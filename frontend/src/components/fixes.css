@@ -1,0 +1,77 @@
+/* ======================================================
+   Logo
+   Icon on the left, name and subtitle stacked on the right.
+   Replaces the brand rules in the earlier fixes.css.
+====================================================== */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-logo .brand-icon {
+  position: static;
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-logo .brand-icon svg {
+  display: block;
+}
+
+.brand-logo .brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.brand-logo .brand-name {
+  display: block;
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+  color: #0f5c48;
+  white-space: nowrap;
+}
+
+.brand-logo .brand-sub {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #3f7f68;
+  white-space: nowrap;
+}
+
+
+/* ======================================================
+   Food illustrations (unchanged from before)
+====================================================== */
+
+.food-illustration {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.food-illustration svg {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 8px 10px rgba(60, 60, 40, 0.12));
+}
+
+.food-illustration .food-sprouts {
+  margin-bottom: 4px;
+  filter: none;
+}

@@ -1,0 +1,79 @@
+/* ======================================================
+   WASTAGE PAGE - tabs and capped scroll areas
+   Imported from Wastage.jsx after ../styles/wastage.css
+====================================================== */
+
+/* Tab bar */
+
+.wastage-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: max-content;
+  max-width: 100%;
+  margin: 22px 0 18px;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid #dce9e3;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.wastage-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #4f6f66;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.wastage-tabs button:hover {
+  background: #eef6f2;
+}
+
+.wastage-tabs button.active {
+  background: #0f6b58;
+  color: #ffffff;
+}
+
+/* History table: scrolls inside its box instead of growing the page */
+
+.history-table-wrapper {
+  max-height: 560px;
+  overflow: auto;
+}
+
+.history-table-wrapper thead th {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  z-index: 1;
+}
+
+/* Forecast: capped height with its own scrollbar */
+
+.forecast-scroll {
+  max-height: 720px;
+  overflow-y: auto;
+  border-radius: 12px;
+}
+
+/* Tab content stacks cleanly */
+
+.lower-grid {
+  display: block;
+}
+
+.right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}

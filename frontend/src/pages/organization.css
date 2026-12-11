@@ -1,0 +1,7 @@
+/* Backward-compatible stylesheet for older organization page components. */
+@import './Dashboard.css';
+@import './Schools.css';
+@import './SchoolDetails.css';
+@import './MealPlanning.css';
+@import './Sidebar.css';
+@import './Topbar.css';

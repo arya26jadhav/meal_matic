@@ -1,0 +1,70 @@
+/* Wastage forecast widgets (school + organization). All classes are prefixed fc- */
+
+.fc-card{background:#fff;border:1px solid #e2ebe7;border-radius:14px;padding:20px 22px;margin:0 0 18px;color:#31524a;font-family:inherit}
+.fc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.fc-title{display:flex;align-items:center;gap:10px}
+.fc-title h3{margin:0;font-size:16px;color:#31524a}
+.fc-title p{margin:3px 0 0;font-size:11px;color:#84928c}
+.fc-title .fc-icon{width:38px;height:38px;border-radius:10px;background:#eaf3ef;color:#31524a;display:grid;place-items:center;flex-shrink:0}
+.fc-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fc-seg{display:inline-flex;border:1px solid #d5e4dd;border-radius:8px;overflow:hidden}
+.fc-seg button{border:0;background:#fff;color:#587068;font-size:11px;padding:6px 11px;cursor:pointer}
+.fc-seg button.on{background:#31524a;color:#fff}
+.fc-refresh{border:1px solid #d5e4dd;background:#fff;color:#31524a;border-radius:8px;width:30px;height:30px;display:grid;place-items:center;cursor:pointer}
+.fc-refresh:hover{background:#edf5f1}
+
+.fc-badges{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}
+.fc-badge{font-size:10px;padding:4px 9px;border-radius:20px;background:#eef4f1;color:#4c6158}
+.fc-badge.ml{background:#e6f5ed;color:#23805e}
+.fc-badge.warn{background:#fff6df;color:#8f6a14}
+.fc-badge.conf-high{background:#e6f5ed;color:#23805e}
+.fc-badge.conf-medium{background:#fff6df;color:#8f6a14}
+.fc-badge.conf-low{background:#fff0ed;color:#b0533f}
+
+.fc-notes{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.fc-note{display:flex;gap:8px;align-items:flex-start;font-size:11px;background:#fff9e8;border:1px solid #f3e5b5;color:#7d6317;border-radius:9px;padding:9px 11px}
+.fc-note svg{flex-shrink:0;margin-top:1px}
+
+.fc-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.fc-stat{background:#f7faf8;border:1px solid #e5ede9;border-radius:11px;padding:12px 14px}
+.fc-stat span{display:block;font-size:10px;color:#84928c}
+.fc-stat strong{display:block;font-size:22px;color:#31524a;margin-top:3px}
+.fc-stat small{display:block;font-size:10px;color:#99a49f;margin-top:2px}
+.fc-stat.good strong{color:#23805e}
+
+.fc-chart-wrap{border:1px solid #e5ede9;border-radius:11px;padding:12px 12px 6px;margin-bottom:16px;overflow-x:auto}
+.fc-legend{display:flex;gap:16px;font-size:10px;color:#6f7f78;margin:0 0 6px 4px;flex-wrap:wrap}
+.fc-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+
+.fc-table-wrap{border:1px solid #e6ece9;border-radius:10px;overflow-x:auto}
+.fc-table{width:100%;border-collapse:collapse;font-size:11px;min-width:720px}
+.fc-table th{background:#f7faf8;color:#8a9791;font-size:10px;font-weight:700;text-align:right;padding:9px 11px;white-space:nowrap}
+.fc-table th:first-child,.fc-table td:first-child{text-align:left}
+.fc-table td{padding:10px 11px;border-top:1px solid #edf1ef;text-align:right;color:#586760;white-space:nowrap}
+.fc-table td:first-child{color:#41534c;font-weight:600}
+.fc-table td small{display:block;color:#9aa59f;font-size:9px;margin-top:2px;font-weight:400}
+.fc-table tr.closed td{color:#a9b3ae;background:#fafbfa}
+.fc-table .save{color:#23805e;font-weight:700}
+.fc-table .rec{color:#31524a;font-weight:700}
+.fc-table .school-row td{background:#f3f8f5;color:#31524a;font-weight:700;text-align:left;border-top:1px solid #dcebe3}
+
+.fc-empty,.fc-loading,.fc-error{padding:22px;text-align:center;font-size:12px;color:#8b9792}
+.fc-error{color:#a65342;background:#fff4f1;border:1px solid #f0cfc7;border-radius:9px;margin-bottom:10px}
+.fc-foot{margin:12px 2px 0;font-size:10px;color:#95a19b;line-height:1.5}
+
+.fc-page{padding:30px 0}
+.fc-page .fc-pagehead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.fc-page .fc-pagehead h1{font-size:28px;color:#31524a;margin:0}
+.fc-page .fc-pagehead p{font-size:12px;color:#85938d;margin:5px 0 0}
+.fc-school-list{display:flex;flex-direction:column;gap:12px}
+.fc-school{border:1px solid #e5ede9;border-radius:12px;background:#fff}
+.fc-school>button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border:0;background:transparent;cursor:pointer;text-align:left;color:#31524a}
+.fc-school>button strong{font-size:13px;display:block}
+.fc-school>button span{font-size:10px;color:#84928c}
+.fc-school-body{padding:0 16px 16px}
+
+@media(max-width:900px){.fc-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.fc-stats{grid-template-columns:1fr}.fc-card{padding:16px}}
+.fc-tabs{display:inline-flex;gap:4px;padding:4px;background:#eef4f1;border-radius:10px;margin:0 0 16px}
+.fc-tabs a{padding:7px 14px;border-radius:7px;font-size:12px;font-weight:600;color:#587068;text-decoration:none}
+.fc-tabs a.on{background:#31524a;color:#fff}

@@ -1,0 +1,57 @@
+/* ======================================================
+   Logo placement
+   Puts the icon and name side by side instead of overlapping.
+====================================================== */
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-logo .brand-icon {
+  position: static;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #15936f, #0b7a5f);
+  color: #ffffff;
+}
+
+.brand-logo span {
+  position: static;
+  margin: 0;
+  white-space: nowrap;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  color: #0b7a5f;
+}
+
+
+/* ======================================================
+   Food illustrations (replaces the emoji row)
+====================================================== */
+
+.food-illustration {
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.food-illustration svg {
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 8px 10px rgba(60, 60, 40, 0.12));
+}
+
+.food-illustration .food-sprouts {
+  margin-bottom: 4px;
+  filter: none;
+}

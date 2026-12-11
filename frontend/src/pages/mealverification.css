@@ -1,0 +1,1147 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  background: #f7faf4;
+  color: #18594d;
+}
+
+
+/* ======================================================
+   PAGE
+====================================================== */
+
+.meal-page {
+  min-height: 100vh;
+  display: flex;
+  background: #f7faf4;
+}
+
+
+/* ======================================================
+   SIDEBAR
+====================================================== */
+
+.meal-sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+
+  width: 262px;
+
+  background: #075248;
+  color: white;
+
+  overflow: hidden;
+  z-index: 20;
+}
+
+
+.meal-sidebar-logo {
+  height: 78px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 13px 20px;
+
+  border-bottom:
+    1px solid rgba(255,255,255,0.08);
+}
+
+
+.meal-logo-circle {
+  width: 32px;
+  height: 32px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #d9efdc;
+  color: #278466;
+}
+
+
+.meal-sidebar-logo h2 {
+  margin: 0;
+
+  font-family:
+    "Playfair Display",
+    serif;
+
+  font-size: 20px;
+}
+
+
+.meal-sidebar-logo span {
+  display: block;
+
+  margin-top: 1px;
+
+  font-size: 8px;
+
+  color: #cfe6dd;
+}
+
+
+/* ======================================================
+   NAV
+====================================================== */
+
+.meal-nav {
+  padding: 14px 10px;
+}
+
+
+.meal-nav-item {
+  height: 36px;
+
+  margin-bottom: 4px;
+
+  padding: 0 10px;
+
+  border-radius: 9px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  color: #d3e6df;
+
+  font-size: 10px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+
+.meal-nav-item:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+
+.meal-nav-item.active {
+  background: rgba(151,209,188,0.3);
+  color: white;
+}
+
+
+/* ======================================================
+   SIDEBAR BOTTOM
+====================================================== */
+
+.meal-sidebar-bottom {
+  position: absolute;
+
+  bottom: 20px;
+
+  left: 17px;
+
+  color: #d9e9e2;
+}
+
+
+.meal-sidebar-bottom p {
+  position: relative;
+  z-index: 2;
+
+  margin: 0;
+
+  font-family:
+    "Playfair Display",
+    serif;
+
+  font-size: 12px;
+
+  font-style: italic;
+
+  line-height: 15px;
+}
+
+
+.meal-sidebar-bottom strong {
+  font-weight: 700;
+}
+
+
+.meal-sidebar-bottom svg {
+  position: absolute;
+
+  opacity: 0.15;
+}
+
+
+.leaf-one {
+  width: 50px;
+  left: -20px;
+  bottom: -30px;
+}
+
+
+.leaf-two {
+  width: 35px;
+  left: 25px;
+  bottom: -42px;
+}
+
+
+.leaf-three {
+  width: 28px;
+  left: 55px;
+  bottom: -15px;
+}
+
+
+.meal-heart {
+  position: absolute;
+
+  right: -90px;
+
+  bottom: 0;
+
+  color: #c5ded4;
+}
+
+
+/* ======================================================
+   MAIN
+====================================================== */
+
+.meal-main {
+  width: calc(100% - 262px);
+
+  margin-left: 262px;
+
+  min-height: 100vh;
+}
+
+
+/* ======================================================
+   HEADER
+====================================================== */
+
+.meal-header {
+  height: 74px;
+
+  padding:
+    0 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #fbfcf7;
+
+  border-bottom:
+    1px solid #dce7e0;
+}
+
+
+.meal-school {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+}
+
+
+.meal-school-icon {
+  color: #328e70;
+}
+
+
+.meal-school h1 {
+  margin: 0;
+
+  font-family:
+    "Playfair Display",
+    serif;
+
+  font-size: 17px;
+
+  color: #185c4e;
+}
+
+
+.meal-school-details {
+  display: flex;
+
+  gap: 8px;
+
+  margin-top: 4px;
+
+  color: #81958e;
+
+  font-size: 9px;
+}
+
+
+.meal-header-right {
+  display: flex;
+
+  align-items: center;
+
+  gap: 22px;
+}
+
+
+.meal-bell {
+  position: relative;
+
+  color: #16866c;
+}
+
+
+.meal-bell span {
+  position: absolute;
+
+  top: -7px;
+  right: -6px;
+
+  width: 13px;
+  height: 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e77c87;
+
+  color: white;
+
+  font-size: 7px;
+}
+
+
+.meal-admin {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+}
+
+
+.meal-admin-icon {
+  width: 34px;
+  height: 34px;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #d9efdf;
+
+  color: #087960;
+}
+
+
+.meal-admin strong {
+  display: block;
+
+  font-size: 10px;
+}
+
+
+.meal-admin small {
+  display: block;
+
+  margin-top: 2px;
+
+  color: #879b94;
+
+  font-size: 8px;
+}
+
+
+/* ======================================================
+   CONTENT
+====================================================== */
+
+.meal-content {
+  padding: 28px 25px 30px;
+
+  max-width: 1130px;
+
+  margin: auto;
+}
+
+
+/* ======================================================
+   LAYOUT
+   minmax(0, …) lets each column shrink below its content
+   width, so the history table can't push the card off-screen.
+====================================================== */
+
+.meal-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1.04fr);
+
+  gap: 18px;
+}
+
+
+.meal-layout > * {
+  min-width: 0;
+}
+
+
+/* ======================================================
+   CARDS
+====================================================== */
+
+.meal-upload-card,
+.meal-history-card {
+  background: white;
+
+  border:
+    1px solid #dce8e0;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 3px 14px
+    rgba(30,90,70,0.04);
+}
+
+
+/* ======================================================
+   LEFT CARD
+====================================================== */
+
+.meal-upload-card {
+  padding: 21px 23px;
+}
+
+
+.meal-upload-card h2,
+.meal-history-card h2 {
+  margin: 0;
+
+  font-family:
+    "Playfair Display",
+    serif;
+
+  font-size: 19px;
+
+  color: #175b4e;
+}
+
+
+.meal-description {
+  margin:
+    5px 0 16px;
+
+  color: #80968e;
+
+  font-size: 9px;
+
+  line-height: 14px;
+}
+
+
+/* ======================================================
+   DROP ZONE
+====================================================== */
+
+.meal-drop-zone {
+  height: 145px;
+
+  border:
+    1.5px dashed #cbdcd4;
+
+  border-radius: 8px;
+
+  background: #fbfdfb;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  transition: 0.2s;
+
+  position: relative;
+}
+
+
+.meal-drop-zone:hover,
+.meal-drop-zone.drag-active {
+  border-color: #48a286;
+
+  background: #f3faf5;
+}
+
+
+.meal-camera {
+  color: #438d78;
+
+  margin-bottom: 10px;
+}
+
+
+.meal-drop-zone strong {
+  color: #667e76;
+
+  font-size: 9px;
+
+  font-weight: 500;
+}
+
+
+.meal-drop-zone > span {
+  margin-top: 6px;
+
+  color: #a0afa9;
+
+  font-size: 8px;
+}
+
+
+/* ======================================================
+   IMAGE PREVIEW
+====================================================== */
+
+.meal-image-preview {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+}
+
+
+.meal-image-preview img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+
+.meal-remove-image {
+  position: absolute;
+
+  right: 8px;
+  top: 8px;
+
+  width: 27px;
+  height: 27px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: white;
+
+  color: #777;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  cursor: pointer;
+}
+
+
+.meal-change-overlay {
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  padding: 10px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 6px;
+
+  color: white;
+
+  font-size: 8px;
+
+  background:
+    linear-gradient(
+      transparent,
+      rgba(0,0,0,0.6)
+    );
+}
+
+
+/* ======================================================
+   SCORE
+====================================================== */
+
+.meal-score-section {
+  margin-top: 14px;
+}
+
+
+.meal-score-section label,
+.nutrition-section label {
+  display: block;
+
+  margin-bottom: 6px;
+
+  color: #63877d;
+
+  font-size: 9px;
+
+  font-weight: 500;
+}
+
+
+.meal-score-input {
+  height: 34px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 7px;
+
+  padding: 0 9px;
+
+  border:
+    1px solid #dbe7e0;
+
+  border-radius: 6px;
+
+  background: #fbfcfa;
+
+  color: #57947f;
+}
+
+
+.meal-score-input input {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #607c75;
+
+  font-size: 10px;
+}
+
+
+/* ======================================================
+   NUTRITION
+====================================================== */
+
+.nutrition-section {
+  margin-top: 12px;
+}
+
+
+.nutrition-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 8px;
+}
+
+
+.nutrition-box {
+  min-height: 60px;
+
+  padding: 9px;
+
+  border:
+    1px solid #dce7e1;
+
+  border-radius: 6px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #fbfdfb,
+      #f4f9f5
+    );
+}
+
+
+.nutrition-box span {
+  display: block;
+
+  color: #7d938c;
+
+  font-size: 8px;
+}
+
+
+.nutrition-box strong {
+  display: block;
+
+  margin-top: 8px;
+
+  color: #5d8178;
+
+  font-size: 10px;
+
+  font-weight: 500;
+}
+
+
+/* ======================================================
+   SUBMIT
+====================================================== */
+
+.meal-submit {
+  width: 100%;
+
+  height: 38px;
+
+  margin-top: 14px;
+
+  border: none;
+
+  border-radius: 6px;
+
+  background: #0b9074;
+
+  color: white;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  font-family: "DM Sans";
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+
+.meal-submit:hover {
+  background: #087b63;
+}
+
+
+.meal-submit:disabled {
+  opacity: 0.7;
+
+  cursor: wait;
+}
+
+
+/* ======================================================
+   HISTORY
+====================================================== */
+
+.meal-history-card {
+  overflow: hidden;
+  min-width: 0;
+}
+
+
+.meal-history-title {
+  padding:
+    20px 19px 14px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+}
+
+
+.meal-history-title p {
+  margin: 4px 0 0;
+
+  color: #879b94;
+
+  font-size: 8px;
+}
+
+
+.meal-record-count {
+  min-width: 43px;
+
+  padding: 5px 8px;
+
+  border-radius: 6px;
+
+  background: #edf8f0;
+
+  color: #2d876d;
+
+  font-size: 12px;
+
+  text-align: center;
+
+  font-weight: 600;
+}
+
+
+.meal-record-count small {
+  display: block;
+
+  font-size: 6px;
+
+  font-weight: 400;
+}
+
+
+/* ======================================================
+   TABLE SCROLL WRAPPER
+   The table scrolls inside the card instead of overflowing it.
+====================================================== */
+
+.meal-table-scroll {
+  overflow-x: auto;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+
+.meal-table-inner {
+  min-width: 640px;
+}
+
+
+/* ======================================================
+   TABLE HEADER
+====================================================== */
+
+.meal-table-header {
+  min-height: 43px;
+
+  padding: 0 17px;
+
+  display: grid;
+
+  grid-template-columns:
+    0.85fr
+    0.9fr
+    0.7fr
+    0.75fr
+    1fr
+    auto;
+
+  column-gap: 12px;
+
+  align-items: center;
+
+  background: #eaf6ed;
+
+  color: #4d8173;
+
+  font-size: 7px;
+
+  font-weight: 600;
+}
+
+
+.meal-table-header div {
+  display: flex;
+
+  align-items: center;
+
+  gap: 4px;
+}
+
+
+/* ======================================================
+   HISTORY ROW
+====================================================== */
+
+.meal-history-row {
+  min-height: 64px;
+
+  padding: 5px 17px;
+
+  display: grid;
+
+  grid-template-columns:
+    0.85fr
+    0.9fr
+    0.7fr
+    0.75fr
+    1fr
+    auto;
+
+  column-gap: 12px;
+
+  align-items: center;
+
+  border-bottom:
+    1px solid #edf1ee;
+
+  color: #64877e;
+
+  font-size: 7px;
+}
+
+
+.meal-history-row > div:last-child {
+  white-space: nowrap;
+}
+
+
+.meal-name {
+  color: #52796f;
+}
+
+
+.history-meal-image {
+  width: 52px;
+  height: 43px;
+
+  object-fit: cover;
+
+  border-radius: 5px;
+}
+
+
+.nutrition-rating {
+  color: #608177;
+
+  font-weight: 500;
+}
+
+
+.status {
+  display: flex;
+
+  align-items: center;
+
+  gap: 4px;
+
+  white-space: nowrap;
+
+  font-size: 7px;
+}
+
+
+.status.good {
+  color: #3c936e;
+}
+
+
+.status.moderate {
+  color: #d39a2d;
+}
+
+
+.status.bad {
+  color: #c75b48;
+}
+
+
+.meal-delete {
+  width: 22px;
+  height: 22px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+
+  background: transparent;
+
+  color: #9caea8;
+
+  cursor: pointer;
+}
+
+
+.meal-delete:hover {
+  color: #c75e67;
+
+  background: #fff1f1;
+
+  border-radius: 4px;
+}
+
+
+/* ======================================================
+   FOOTER
+====================================================== */
+
+.meal-footer {
+  height: 50px;
+
+  margin-top: 15px;
+
+  padding: 0 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  border:
+    1px solid #dce9df;
+
+  border-radius: 8px;
+
+  background: #eff8f1;
+
+  color: #5a8b7d;
+
+  font-size: 8px;
+}
+
+
+.meal-footer svg {
+  color: #44977a;
+}
+
+
+.meal-footer strong {
+  color: #82b19e;
+}
+
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 1050px) {
+
+  .meal-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+}
+
+
+@media (max-width: 800px) {
+
+  .meal-sidebar {
+    width: 70px;
+  }
+
+  .meal-sidebar-logo {
+    justify-content: center;
+
+    padding: 10px;
+  }
+
+  .meal-sidebar-logo > div:last-child,
+  .meal-nav-item span,
+  .meal-sidebar-bottom {
+    display: none;
+  }
+
+  .meal-nav-item {
+    justify-content: center;
+
+    padding: 0;
+  }
+
+  .meal-main {
+    margin-left: 70px;
+
+    width:
+      calc(100% - 70px);
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .meal-header {
+    padding: 0 15px;
+  }
+
+  .meal-school-details {
+    display: none;
+  }
+
+  .meal-admin > div:not(.meal-admin-icon),
+  .meal-admin > svg {
+    display: none;
+  }
+
+  .nutrition-grid {
+    grid-template-columns:
+      1fr 1fr;
+  }
+
+  .meal-table-header {
+    display: none;
+  }
+
+  .meal-table-inner {
+    min-width: 0;
+  }
+
+  .meal-history-row {
+    grid-template-columns:
+      1fr
+      0.8fr
+      60px
+      60px
+      1fr
+      auto;
+
+    gap: 5px;
+  }
+
+}
+
+/* Yes / No radio rows */
+.meal-score-input label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #3f6d60;
+  cursor: pointer;
+}
+.meal-score-input input[type="radio"] {
+  width: auto;
+  margin: 0;
+  accent-color: #0f8a6d;
+}

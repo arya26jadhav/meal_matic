@@ -1,0 +1,9 @@
+scheme_name,age_bracket,gender,iron_rda_mg,calcium_rda_mg,meal_share,iron_meal_mg,calcium_meal_mg,source_name,source_url
+ICMR-NIN RDA,4-6,boys,,,0.3,,,,
+ICMR-NIN RDA,4-6,girls,,,0.3,,,,
+ICMR-NIN RDA,7-9,boys,,,0.3,,,,
+ICMR-NIN RDA,7-9,girls,,,0.3,,,,
+ICMR-NIN RDA,10-12,boys,,,0.3,,,,
+ICMR-NIN RDA,10-12,girls,,,0.3,,,,
+ICMR-NIN RDA,13-15,boys,,,0.3,,,,
+ICMR-NIN RDA,13-15,girls,,,0.3,,,,

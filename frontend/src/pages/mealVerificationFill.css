@@ -1,0 +1,232 @@
+/* ======================================================
+   MEAL VERIFICATION PAGE - size and fill overrides
+   Loaded after mealverification.css. Scoped under
+   .meal-page so no other page is affected.
+====================================================== */
+
+/* Fill the full screen height */
+
+.meal-page {
+  min-height: 100vh;
+}
+
+.meal-page .meal-main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.meal-page .meal-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 1400px;
+  width: 100%;
+  padding: 28px 32px 30px;
+}
+
+/* Two columns. The row takes the leftover height and both cards stretch to it. */
+
+.meal-page .meal-layout {
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.meal-page .meal-upload-card,
+.meal-page .meal-history-card {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 28px;
+}
+
+/* ---------- Upload card ---------- */
+
+.meal-page .meal-upload-card h2 {
+  font-size: 26px;
+}
+
+.meal-page .meal-description {
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.meal-page .meal-drop-zone {
+  height: 190px;
+}
+
+.meal-page .meal-drop-zone strong {
+  font-size: 13px;
+}
+
+.meal-page .meal-drop-zone > span {
+  font-size: 11px;
+  max-width: 85%;
+  line-height: 1.45;
+}
+
+.meal-page .meal-score-section label,
+.meal-page .nutrition-section label {
+  font-size: 12px;
+}
+
+.meal-page .meal-score-input {
+  height: 42px;
+}
+
+.meal-page .meal-score-input input,
+.meal-page .meal-score-input select {
+  font-size: 13px;
+}
+
+.meal-page .meal-score-input label {
+  font-size: 13px;
+}
+
+.meal-page .meal-score-section textarea {
+  font-size: 13px;
+  min-height: 80px !important;
+}
+
+.meal-page .nutrition-box span {
+  font-size: 11px;
+}
+
+.meal-page .nutrition-box strong {
+  font-size: 13px;
+}
+
+.meal-page .meal-submit {
+  height: 46px;
+  font-size: 13px;
+  margin-top: auto;
+}
+
+/* ---------- History card ---------- */
+
+.meal-page .meal-history-title h2 {
+  font-size: 26px;
+}
+
+.meal-page .meal-history-title p {
+  font-size: 12px;
+}
+
+.meal-page .meal-record-count {
+  font-size: 15px;
+}
+
+/* Table takes the free height of the card */
+
+.meal-page .meal-table-scroll {
+  flex: 1;
+  overflow-x: auto;
+}
+
+.meal-page .meal-table-inner {
+  min-width: 760px;
+}
+
+.meal-page .meal-table-header {
+  min-height: 48px;
+  font-size: 12px;
+}
+
+.meal-page .meal-history-row {
+  min-height: 92px;
+  padding: 10px 18px;
+  font-size: 12px;
+  align-items: center;
+}
+
+.meal-page .meal-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.meal-page .history-meal-image {
+  width: 84px;
+  height: 70px;
+  border-radius: 8px;
+}
+
+.meal-page .photo-missing,
+.meal-page .photo-none {
+  display: inline-block;
+  font-size: 11px;
+  color: #a77408;
+  line-height: 1.35;
+}
+
+.meal-page .meal-geo {
+  margin-top: 6px;
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.meal-page .meal-flag {
+  color: #a77408;
+  margin-top: 3px;
+}
+
+.meal-page .status {
+  font-size: 12px;
+}
+
+.meal-page .analysis-btn {
+  font-size: 12px !important;
+  padding: 6px 12px !important;
+}
+
+/* Analysis panel below the table */
+
+.meal-page .history-analysis {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #e3ece7;
+}
+
+.meal-page .history-analysis-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.meal-page .history-analysis-head button {
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+/* Footer bar */
+
+.meal-page .meal-footer {
+  height: 60px;
+  margin-top: 18px;
+  font-size: 12px;
+}
+
+.meal-page .meal-footer span {
+  font-size: 12px;
+}
+
+@media (max-width: 1050px) {
+  .meal-page .meal-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .meal-page .meal-content {
+    padding: 18px;
+  }
+
+  .meal-page .meal-upload-card,
+  .meal-page .meal-history-card {
+    padding: 20px;
+  }
+}

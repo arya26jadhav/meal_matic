@@ -1,0 +1,450 @@
+/* ======================================================
+   ORGANIZATION - SCHOOLS PAGE
+   Everything is scoped under .school-page.
+====================================================== */
+
+.school-page {
+  --sp-primary: #0f7b5f;
+  --sp-deep: #0d4f44;
+  --sp-text: #1f3d37;
+  --sp-muted: #6b7f78;
+  --sp-border: #e1ebe5;
+  --sp-soft: #eef7f2;
+
+  position: relative;
+  z-index: 0;
+  padding: 28px 32px 40px;
+  color: var(--sp-text);
+  font-family: "DM Sans", sans-serif;
+}
+
+.school-page * {
+  box-sizing: border-box;
+}
+
+.school-page h1,
+.school-page h2,
+.school-page p {
+  margin: 0;
+}
+
+
+/* Cards */
+
+.school-page .card {
+  background: #ffffff;
+  border: 1px solid var(--sp-border);
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(15, 80, 65, 0.05);
+  min-width: 0;
+}
+
+
+/* Page header */
+
+.school-page .page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.school-page .page-header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  color: var(--sp-deep);
+}
+
+.school-page .page-header p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--sp-muted);
+}
+
+.school-page .page-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.school-page .search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  width: 280px;
+  padding: 0 14px;
+  border: 1px solid var(--sp-border);
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--sp-muted);
+}
+
+.school-page .search input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--sp-text);
+}
+
+.school-page .secondary-button {
+  height: 44px;
+  padding: 0 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--sp-border);
+  border-radius: 12px;
+  background: #ffffff;
+  color: var(--sp-deep);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.school-page .secondary-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+
+/* Notice */
+
+.school-page .alloc-note {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--sp-soft);
+  color: var(--sp-deep);
+  font-size: 14px;
+}
+
+.school-page .org-error {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #fdecea;
+  color: #b3372b;
+  font-size: 14px;
+}
+
+
+/* Two columns: list on the left, details on the right.
+   Both columns start at the same top edge. */
+
+.school-page .schools-layout {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: minmax(320px, 0.9fr) minmax(0, 1.35fr);
+  gap: 24px;
+  align-items: start;
+}
+
+
+/* List card */
+
+.school-page .school-list {
+  padding: 22px 0 10px;
+  overflow: hidden;
+}
+
+.school-page .school-list > h2 {
+  padding: 0 22px 14px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--sp-deep);
+}
+
+.school-page .school-list-item {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  border-top: 1px solid var(--sp-border);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.school-page .school-list-item:hover {
+  background: #f6fbf8;
+}
+
+.school-page .school-list-item.selected {
+  background: #e9f5ef;
+  box-shadow: inset 3px 0 0 var(--sp-primary);
+}
+
+.school-page .school-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sp-soft);
+  color: var(--sp-primary);
+}
+
+.school-page .school-list-item strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sp-text);
+  line-height: 1.35;
+}
+
+.school-page .school-list-item > div > span {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--sp-muted);
+}
+
+.school-page .school-list-item small {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--sp-muted);
+}
+
+.school-page .school-list-item em {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #e4f4ea;
+  color: #2e7d52;
+  font-style: normal;
+  font-size: 12px;
+}
+
+.school-page .school-list-item > svg {
+  color: var(--sp-muted);
+}
+
+.school-page .empty-state {
+  padding: 28px 22px;
+  font-size: 14px;
+  color: var(--sp-muted);
+}
+
+
+/* Details column */
+
+.school-page .school-details {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.school-page .school-profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px 26px;
+}
+
+.school-page .school-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.school-page .large-school-icon {
+  width: 60px;
+  height: 60px;
+  flex: 0 0 60px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--sp-soft);
+  color: var(--sp-primary);
+}
+
+.school-page .school-heading h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--sp-deep);
+  line-height: 1.25;
+}
+
+.school-page .school-heading p {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--sp-muted);
+}
+
+.school-page .active-badge {
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: #e4f4ea;
+  color: #2e7d52;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+/* Tabs */
+
+.school-page .school-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px;
+  overflow-x: auto;
+}
+
+.school-page .school-tabs > a {
+  padding: 10px 18px;
+  border-radius: 10px;
+  color: #2f4c45;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.school-page .school-tabs > a:hover {
+  background: #f1f7f3;
+}
+
+.school-page .school-tabs > a.tab-active {
+  background: var(--sp-deep);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+
+/* Detail cards: two equal columns, the serve card spans both */
+
+.school-page .detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: stretch;
+}
+
+.school-page .detail-grid > section {
+  padding: 24px 26px;
+}
+
+.school-page .detail-grid > section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--sp-deep);
+  margin-bottom: 18px;
+}
+
+.school-page .profile-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 22px;
+}
+
+.school-page .profile-grid > div {
+  min-width: 0;
+}
+
+.school-page .profile-grid label,
+.school-page .detail-grid label {
+  display: block;
+  font-size: 13px;
+  color: var(--sp-muted);
+  margin-bottom: 4px;
+}
+
+.school-page .profile-grid strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sp-text);
+  word-break: break-word;
+  line-height: 1.4;
+}
+
+.school-page .quick-stat {
+  display: grid;
+  grid-template-columns: 26px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-top: 1px solid var(--sp-border);
+  font-size: 14px;
+}
+
+.school-page .quick-stat:first-of-type {
+  border-top: none;
+}
+
+.school-page .quick-stat span {
+  color: var(--sp-muted);
+}
+
+.school-page .quick-stat strong {
+  font-weight: 600;
+  color: var(--sp-text);
+}
+
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 1200px) {
+  .school-page .schools-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .school-page {
+    padding: 20px 16px 32px;
+  }
+
+  .school-page .search {
+    width: 100%;
+  }
+
+  .school-page .detail-grid,
+  .school-page .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .school-page .detail-grid > section[style] {
+    grid-column: auto !important;
+  }
+}
+
+/* Show the full-width "What you serve" card first,
+   so School Profile and Period of Service sit side by side below it */
+.school-page .detail-grid > section[style] {
+  order: -1;
+}
+/* Make the school list card fill the full height of the right column */
+.school-page .schools-layout {
+  align-items: stretch;
+}
+
+.school-page .school-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.school-page .school-list > .school-list-item:last-of-type {
+  flex: 0 0 auto;
+}

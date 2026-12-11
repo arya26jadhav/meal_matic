@@ -1,0 +1,4 @@
+school_stage,scheme_name,calories_kcal,protein_g,food_grains_g,pulses_g,vegetables_g,oil_fat_g,iron_mg,calcium_mg,effective_from,effective_to,verified_at,source_name,source_url
+primary,PM POSHAN,450,12,100,20,50,5,,,2022-12-21,,2026-12-09,Guidelines on PM POSHAN Scheme DO No 1-3/2022-Desk(PM POSHAN) Section 1.7 p.12,https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines on PM POSHAN SCHEME.pdf
+upper_primary,PM POSHAN,700,20,150,30,75,7.5,,,2022-12-21,,2026-12-09,Guidelines on PM POSHAN Scheme DO No 1-3/2022-Desk(PM POSHAN) Section 1.7 p.12,https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines on PM POSHAN SCHEME.pdf
+bal_vatika,PM POSHAN,450,12,100,20,50,5,,,2022-12-21,,2026-12-09,Guidelines on PM POSHAN Scheme DO No 1-3/2022-Desk(PM POSHAN) Section 3 p.32 (Bal Vatika same as primary),https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines on PM POSHAN SCHEME.pdf

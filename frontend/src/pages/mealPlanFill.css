@@ -1,0 +1,470 @@
+/* ======================================================
+   MEAL PLAN PAGE - size and fill overrides
+   Loaded after ../styles/mealPlan.css, scoped under
+   .mealplan-page so no other page is affected.
+====================================================== */
+
+/* Full screen height */
+
+.mealplan-page {
+  min-height: 100vh;
+}
+
+.mealplan-page .main-content {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+.mealplan-page .page-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 1400px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 28px 32px 30px;
+}
+
+/* Banner */
+
+.mealplan-page .page-banner {
+  padding: 26px 30px;
+  border-radius: 20px;
+}
+
+.mealplan-page .page-banner h1 {
+  font-size: 34px;
+}
+
+.mealplan-page .page-banner p {
+  font-size: 14px;
+}
+
+/* Week selector */
+
+.mealplan-page .week-row {
+  margin-bottom: 20px;
+}
+
+.mealplan-page .week-selector {
+  border-radius: 999px;
+}
+
+.mealplan-page .week-selector strong {
+  font-size: 16px;
+}
+
+.mealplan-page .week-selector span {
+  font-size: 13px;
+}
+
+/* Meal grid on the left, summary panel on the right */
+
+.mealplan-page .meal-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 20px;
+  align-items: stretch;
+  min-width: 0;
+}
+
+/* 4 cards per row, equal height within each row */
+
+.mealplan-page .meal-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: 16px;
+  align-content: start;
+  min-width: 0;
+}
+
+.mealplan-page .meal-card {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 18px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.mealplan-page .meal-card-header {
+  border-radius: 18px 18px 0 0;
+}
+
+.mealplan-page .meal-card-header h2 {
+  font-size: 19px;
+  line-height: 1.2;
+}
+
+.mealplan-page .meal-card-header p {
+  font-size: 12px;
+}
+
+.mealplan-page .lunch-row {
+  padding-top: 18px;
+}
+
+.mealplan-page .lunch-details h3 {
+  font-size: 21px;
+}
+
+.mealplan-page .lunch-details p {
+  font-size: 17px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.mealplan-page .lunch-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+/* Nutrition box sits at the bottom of each card */
+
+.mealplan-page .meal-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.mealplan-page .nutrition-box {
+  margin-top: auto;
+  border-radius: 14px;
+  min-width: 0;
+}
+
+.mealplan-page .nutrition-values {
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.mealplan-page .nutrition-title span {
+  font-size: 13px;
+}
+
+/* Weekly summary panel */
+
+.mealplan-page .weekly-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 18px;
+  border-radius: 20px;
+  min-width: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.mealplan-page .summary-heading {
+  flex-shrink: 0;
+}
+
+.mealplan-page .summary-heading h2 {
+  font-size: 20px;
+  line-height: 1.2;
+}
+
+/* Each stat: fixed icon on the left, text fills the rest */
+
+.mealplan-page .summary-item {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 16px;
+  min-width: 0;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.mealplan-page .summary-icon {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mealplan-page .summary-item > div {
+  min-width: 0;
+}
+
+.mealplan-page .summary-item span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.mealplan-page .summary-item strong {
+  display: block;
+  margin-top: 2px;
+  font-size: 14px;
+  line-height: 1.3;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Closing message stays inside the panel */
+
+.mealplan-page .summary-message {
+  margin-top: auto;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 16px;
+  box-sizing: border-box;
+}
+
+.mealplan-page .summary-message span {
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+/* Note at the bottom of the page */
+
+.mealplan-page .nutrition-note {
+  margin-top: 18px;
+  font-size: 12px;
+}
+
+/* ======================================================
+   COLOUR AND NUTRITION VISIBILITY
+   Each day gets its own accent colour (1 to 7 in the order shown)
+====================================================== */
+
+.mealplan-page .meal-grid .meal-card:nth-child(7n+1) { --accent: #0b7a66; --accent-soft: #e6f5f0; }
+.mealplan-page .meal-grid .meal-card:nth-child(7n+2) { --accent: #1d5fa8; --accent-soft: #e8f0fb; }
+.mealplan-page .meal-grid .meal-card:nth-child(7n+3) { --accent: #b7701a; --accent-soft: #fdf3e4; }
+.mealplan-page .meal-grid .meal-card:nth-child(7n+4) { --accent: #7b3fa0; --accent-soft: #f3eafa; }
+.mealplan-page .meal-grid .meal-card:nth-child(7n+5) { --accent: #b83c63; --accent-soft: #fbeaf0; }
+.mealplan-page .meal-grid .meal-card:nth-child(7n+6) { --accent: #3f51b5; --accent-soft: #eceefb; }
+.mealplan-page .meal-grid .meal-card:nth-child(7n+7) { --accent: #2e7d32; --accent-soft: #e9f5ea; }
+
+/* Card and header take the day's colour */
+
+.mealplan-page .meal-card {
+  border: 1px solid var(--accent-soft);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.mealplan-page .meal-card-header {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 75%, #ffffff 25%)) !important;
+  color: #ffffff;
+}
+
+/* Lunch icon and title use the accent */
+
+.mealplan-page .lunch-icon,
+.mealplan-page .lunch-icon svg {
+  color: var(--accent);
+  stroke: var(--accent);
+}
+
+.mealplan-page .lunch-details h3 {
+  color: #1c2b27;
+}
+
+.mealplan-page .lunch-details p {
+  color: #2f4a43;
+  font-weight: 500;
+}
+
+/* Nutrition box: stronger tint, clear border, bigger values */
+
+.mealplan-page .nutrition-box {
+  background: var(--accent-soft);
+  border: 1.5px solid var(--accent);
+  padding: 12px 14px;
+}
+
+.mealplan-page .nutrition-title {
+  color: #1c2b27;
+}
+
+.mealplan-page .nutrition-title span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1c2b27;
+}
+
+.mealplan-page .nutrition-title svg {
+  color: var(--accent);
+}
+
+.mealplan-page .nutrition-values {
+  font-size: 14px;
+  color: #1c2b27;
+  font-weight: 600;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.mealplan-page .nutrition-values strong {
+  font-size: 16px;
+  color: var(--accent);
+}
+
+.mealplan-page .nutrition-values span {
+  font-size: 13px;
+}
+
+.mealplan-page .nutrition-values span:nth-child(even) {
+  color: var(--accent);
+  opacity: 0.7;
+}
+
+/* Summary panel gets a soft gradient */
+
+.mealplan-page .weekly-summary {
+  background: linear-gradient(180deg, #e3f4ec 0%, #f4fbf7 100%);
+}
+
+/* Day header text centred */
+
+.mealplan-page .meal-card-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.mealplan-page .meal-card-header h2,
+.mealplan-page .meal-card-header p {
+  margin: 0;
+  text-align: center;
+  width: 100%;
+}
+
+/* Nutrition label shows its full text */
+
+.mealplan-page .nutrition-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.mealplan-page .nutrition-title span {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Nutrition box: simple and clean, no outline */
+
+.mealplan-page .nutrition-box {
+  background: #f7faf8;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: none;
+}
+
+.mealplan-page .nutrition-title span {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7d76;
+}
+
+.mealplan-page .nutrition-title svg {
+  color: var(--accent);
+}
+
+.mealplan-page .nutrition-values {
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7d76;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.mealplan-page .nutrition-values strong {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.mealplan-page .nutrition-values span {
+  font-size: 12px;
+  color: #6b7d76;
+  opacity: 1;
+}
+
+.mealplan-page .nutrition-values span:nth-child(even) {
+  color: #b8c4bf;
+  opacity: 1;
+}
+
+/* Nutrition box sizes to its content, so nothing is cut off */
+
+.mealplan-page .nutrition-box {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  overflow: visible;
+  flex-shrink: 0;
+  padding: 12px 14px;
+}
+
+.mealplan-page .nutrition-title {
+  height: auto;
+  overflow: visible;
+  line-height: 1.35;
+}
+
+.mealplan-page .nutrition-title span {
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.mealplan-page .nutrition-values {
+  height: auto;
+  overflow: visible;
+  flex-wrap: wrap;
+  row-gap: 4px;
+  line-height: 1.4;
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 1300px) {
+  .mealplan-page .meal-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1000px) {
+  .mealplan-page .meal-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mealplan-page .meal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mealplan-page .weekly-summary {
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .mealplan-page .meal-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

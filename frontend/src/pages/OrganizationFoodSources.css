@@ -1,0 +1,22 @@
+/* Builds on OrganizationDocuments.css (odoc-*) */
+.odoc-field select { height: 38px; padding: 0 10px; border: 1px solid #d3e0d9; border-radius: 8px; font: inherit; font-size: 14px; background: #fff; }
+.odoc-field .odoc-muted { font-size: 12px; }
+.ofs-add { height: 38px; display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; }
+.ofs-form h3 { margin: 0 0 12px; font-size: 16px; }
+.ofs-form .odoc-form-actions { margin-top: 14px; }
+.ofs-card .odoc-card-head p { margin-bottom: 8px; }
+.ofs-items { display: flex; align-items: center; gap: 6px; }
+.odoc-tag.ofs-active { background: #dff3e8; color: #1c7a4f; }
+.ofs-meta { list-style: none; margin: 0 0 14px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; font-size: 13px; color: #4d6259; }
+.ofs-meta li { display: flex; align-items: flex-start; gap: 6px; }
+.ofs-meta li svg { flex: 0 0 auto; margin-top: 2px; color: #0b7d5f; }
+.ofs-proofs-head { display: flex; justify-content: space-between; align-items: center; margin: 4px 0 10px; font-size: 14px; }
+.ofs-stats { display: flex; gap: 28px; flex-wrap: wrap; margin-bottom: 4px; }
+.ofs-stats div { display: flex; flex-direction: column; }
+.ofs-stats strong { font-size: 20px; }
+.ofs-stats small { margin: 0; }
+.ofs-empty { color: #6f8279; font-size: 14px; }
+@media (max-width: 640px) {
+  .ofs-meta { grid-template-columns: 1fr; }
+  .odoc-head { flex-wrap: wrap; }
+}

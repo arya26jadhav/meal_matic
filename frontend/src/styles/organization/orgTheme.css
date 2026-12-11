@@ -1,0 +1,166 @@
+/* =====================================================================
+   ORGANIZATION PORTAL THEME
+   Every rule is scoped to .organization-shell so it can never leak into the
+   school / government portals, and beats the generic class names
+   (.primary-button, .search, .card ...) that other stylesheets also define.
+   The old global `.primary-button` (60px tall, 100% wide, meant for the login
+   form) was leaking into every org page and is the reason buttons looked
+   uneven.
+   ===================================================================== */
+.organization-shell {
+  --o-green: #0b7d5f;
+  --o-green-dark: #086a50;
+  --o-ink: #1f3a33;
+  --o-muted: #6f8279;
+  --o-line: #e0e9e4;
+  --o-soft: #eef6f1;
+  font-family: "DM Sans", Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--o-ink);
+}
+
+/* ---------- sidebar: fit all 15 links ---------- */
+.organization-shell .edi-nav-item { height: 38px; margin: 2px 0; font-size: 14.5px; }
+.organization-shell .edi-sidebar-footer { height: 112px; }
+
+/* ---------- top bar ---------- */
+.organization-shell .topbar { height: 76px; padding: 0 32px; border-bottom: 1px solid var(--o-line); }
+.organization-shell .org-title { align-items: center; gap: 14px; }
+.organization-shell .org-title > svg { flex: 0 0 auto; padding: 9px; box-sizing: content-box; width: 28px; height: 28px; border-radius: 12px; background: var(--o-soft); color: var(--o-green); }
+.organization-shell .org-title h2 { margin: 0; font-size: 19px; line-height: 1.25; }
+.organization-shell .org-title span { margin-top: 2px; font-size: 12.5px; }
+.organization-shell .topbar-right { gap: 18px; font-size: 12.5px; }
+.organization-shell .topbar-right small { font-size: 11px; }
+.organization-shell .user strong { font-size: 13px; }
+.organization-shell .org-logout { width: 38px; height: 38px; border-radius: 10px; cursor: pointer; }
+
+/* ---------- page container + headers ---------- */
+.organization-shell .organization-page-content { padding: 0 32px 48px; }
+.organization-shell .inventory-header, .organization-shell .procurement-header,
+.organization-shell .suppliers-header, .organization-shell .kitchens-header,
+.organization-shell .recipes-header, .organization-shell .budget-header,
+.organization-shell .deliveries-header, .organization-shell .performance-header,
+.organization-shell .reports-header, .organization-shell .profile-header,
+.organization-shell .page-header {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  gap: 16px; margin-bottom: 22px;
+}
+.organization-shell .inventory-header h1, .organization-shell .procurement-header h1,
+.organization-shell .suppliers-header h1, .organization-shell .kitchens-header h1,
+.organization-shell .recipes-header h1, .organization-shell .budget-header h1,
+.organization-shell .deliveries-header h1, .organization-shell .performance-header h1,
+.organization-shell .reports-header h1, .organization-shell .profile-header h1,
+.organization-shell .page-header h1 { font-size: 26px; line-height: 1.2; margin: 0; color: #24473d; }
+.organization-shell .page-header p, .organization-shell .page-subtitle,
+.organization-shell [class$="-header"] > div > p { margin: 5px 0 0; font-size: 13px; color: var(--o-muted); }
+.organization-shell .page-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+/* ---------- buttons: one size, one look ---------- */
+.organization-shell .primary-button,
+.organization-shell .secondary-button,
+.organization-shell .section-header button {
+  box-sizing: border-box; width: auto; height: 40px; margin: 0; padding: 0 16px; flex: 0 0 auto;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  border-radius: 10px; font: 600 13px/1 "DM Sans", Inter, sans-serif; letter-spacing: .1px;
+  white-space: nowrap; cursor: pointer; transition: background .15s, box-shadow .15s, border-color .15s;
+}
+.organization-shell .primary-button {
+  border: 1px solid var(--o-green); background: var(--o-green); color: #fff;
+  box-shadow: 0 1px 2px rgba(8, 106, 80, .18);
+}
+.organization-shell .primary-button:hover:not(:disabled) { background: var(--o-green-dark); border-color: var(--o-green-dark); }
+.organization-shell .secondary-button,
+.organization-shell .section-header button {
+  border: 1px solid #cfdfd7; background: #fff; color: #24473d;
+}
+.organization-shell .secondary-button:hover:not(:disabled),
+.organization-shell .section-header button:hover:not(:disabled) { background: var(--o-soft); border-color: #b7cfc4; }
+.organization-shell .primary-button:disabled,
+.organization-shell .secondary-button:disabled { opacity: .55; cursor: not-allowed; box-shadow: none; }
+.organization-shell .primary-button svg, .organization-shell .secondary-button svg { flex: 0 0 auto; }
+.organization-shell .primary-button:focus-visible, .organization-shell .secondary-button:focus-visible { outline: 3px solid rgba(11, 125, 95, .28); outline-offset: 2px; }
+/* small "Export JSON" style buttons */
+.organization-shell .report-card button, .organization-shell .reports-grid button { height: 34px; font-size: 12px; }
+
+/* ---------- inputs ---------- */
+.organization-shell .search { height: 40px; width: 280px; box-sizing: border-box; border-radius: 10px; border: 1px solid #d5e3db; padding: 0 12px; }
+.organization-shell .search input { font-size: 13px; }
+.organization-shell .search:focus-within { border-color: var(--o-green); box-shadow: 0 0 0 3px rgba(11, 125, 95, .12); }
+.organization-shell .filter-select, .organization-shell .search-input { height: 40px; font-size: 13px; border-radius: 10px; }
+.organization-shell .org-form label { font-size: 12px; font-weight: 600; color: var(--o-muted); }
+.organization-shell .org-form input, .organization-shell .org-form select, .organization-shell .org-form textarea { height: 40px; font-size: 13px; border-radius: 9px; padding: 0 12px; }
+.organization-shell .org-form textarea { height: auto; padding: 10px 12px; }
+.organization-shell .org-form .form-grid { gap: 14px; }
+
+/* ---------- cards, tables, badges, empty states ---------- */
+.organization-shell .card { border-radius: 14px; border-color: var(--o-line); box-shadow: 0 1px 2px rgba(31, 58, 51, .04); }
+.organization-shell .data-table th { font-size: 11.5px; padding: 12px 14px; letter-spacing: .3px; }
+.organization-shell .data-table td { font-size: 13px; padding: 13px 14px; }
+.organization-shell .badge { font-size: 11px; padding: 4px 9px; font-weight: 600; }
+.organization-shell .status { font-size: 11px; padding: 4px 10px; }
+.organization-shell .empty-state { padding: 30px 20px; font-size: 13.5px; color: var(--o-muted); }
+.organization-shell .org-error { font-size: 13px; }
+.organization-shell .org-success { padding: 11px 14px; border: 1px solid #bfe3d1; background: #effaf4; color: #1c7a57; border-radius: 9px; font-size: 13px; margin-bottom: 14px; }
+.organization-shell .inventory-card, .organization-shell .supplier-card, .organization-shell .kitchen-card { border-radius: 14px; }
+.organization-shell .inventory-card h3 { font-size: 14px; }
+.organization-shell .inventory-card p { font-size: 12px; }
+.organization-shell .stock-meta { font-size: 11px; }
+
+/* ---------- dashboard ---------- */
+.organization-shell .dashboard-page { padding: 28px 0 0; }
+.organization-shell .hero { border-radius: 16px; }
+.organization-shell .hero h1 { font-size: 28px; }
+.organization-shell .hero p { font-size: 14px; }
+.organization-shell .stat-card p { font-size: 12.5px; }
+.organization-shell .stat-card span { font-size: 11.5px; }
+.organization-shell .stat-card h2 { font-size: 26px; }
+.organization-shell .section-header h2 { font-size: 17px; }
+.organization-shell .section-header span { font-size: 12px; }
+.organization-shell .section-header a, .organization-shell .quick-actions a { text-decoration: none; color: var(--o-green); font-weight: 600; font-size: 13px; }
+.organization-shell .quick-actions a { display: flex; align-items: center; justify-content: space-between; padding: 12px 14px; border: 1px solid var(--o-line); border-radius: 10px; color: var(--o-ink); background: #fcfdfc; margin-bottom: 8px; }
+.organization-shell .quick-actions a:hover { background: var(--o-soft); }
+.organization-shell .operation-stats span { font-size: 11px; }
+.organization-shell .operation-stats strong { font-size: 19px; }
+.organization-shell .table-head { font-size: 11.5px; }
+.organization-shell .table-row, .organization-shell .table-row strong { font-size: 12.5px; }
+.organization-shell .alert-item strong { font-size: 13px; }
+.organization-shell .alert-item span, .organization-shell .alert-item small { font-size: 11.5px; }
+.organization-shell .org-backend-state { font-size: 12.5px; }
+
+/* ---------- schools page ---------- */
+.organization-shell .school-page { max-width: none; }
+.organization-shell .schools-layout { grid-template-columns: 360px minmax(0, 1fr); gap: 18px; align-items: start; }
+.organization-shell .school-list h2 { font-size: 16px; margin: 2px 4px 14px; font-family: inherit; }
+.organization-shell .school-list-item { padding: 13px; }
+.organization-shell .school-list-item strong { font-size: 13.5px; }
+.organization-shell .school-list-item span, .organization-shell .school-list-item small { font-size: 12px; margin-top: 3px; }
+.organization-shell .school-list-item em { font-size: 11px; padding: 3px 8px; }
+.organization-shell .school-list-item .alloc-tag { display: inline-block; margin: 6px 0 0 6px; font-style: normal; font-size: 11px; color: #44655a; background: #eef3f1; padding: 3px 8px; border-radius: 10px; }
+.organization-shell .school-profile-header { padding: 20px 22px; }
+.organization-shell .school-heading h1 { font-size: 21px; font-family: inherit; }
+.organization-shell .school-heading p { font-size: 12.5px; }
+.organization-shell .active-badge { font-size: 12px; padding: 6px 12px; text-transform: capitalize; }
+.organization-shell .school-tabs { display: flex; gap: 6px; padding: 6px; }
+.organization-shell .school-tabs a { white-space: nowrap; text-decoration: none; color: #5d7269; font-size: 13px; font-weight: 600; padding: 9px 14px; border-radius: 8px; }
+.organization-shell .school-tabs a:hover { background: #f2f6f4; }
+.organization-shell .school-tabs a.tab-active { background: #24473d; color: #fff; }
+.organization-shell .detail-grid h2 { font-size: 16px; font-family: inherit; }
+.organization-shell .profile-grid label { font-size: 12px; }
+.organization-shell .profile-grid strong { font-size: 13.5px; }
+.organization-shell .quick-stat { font-size: 13px; }
+.organization-shell .alloc-note { display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; margin-bottom: 18px; border: 1px solid #cfe5d9; background: #f1faf5; border-radius: 10px; color: #35594c; font-size: 13px; line-height: 1.45; }
+.organization-shell .alloc-note svg { flex: 0 0 auto; margin-top: 1px; color: var(--o-green); }
+
+@media (max-width: 900px) {
+  .organization-shell .organization-page-content { padding: 0 16px 36px; }
+  .organization-shell .search { width: 100%; }
+  .organization-shell .schools-layout { grid-template-columns: 1fr; }
+}
+
+/* ---------- leftovers ---------- */
+/* styles/Dashboard.css (shared with the school portal) paints .dashboard-page cream */
+.organization-shell .dashboard-page { background: transparent; min-height: 0; }
+.organization-shell .organization-refresh-button { height: 42px; border-radius: 10px; font-size: 13px; font-weight: 600; }
+/* empty states should span the whole grid row, not one narrow column */
+.organization-shell [class$="-grid"] > .empty-state,
+.organization-shell [class$="-grid"] > .card.empty-state { grid-column: 1 / -1; }
+.organization-shell .inventory-page > .empty-state, .organization-shell .data-table > .empty-state { width: 100%; box-sizing: border-box; }

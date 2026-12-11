@@ -1,0 +1,19 @@
+.org-onboarding .onboarding-cta{margin-top:16px;display:inline-flex;align-items:center;gap:8px;border:none;border-radius:10px;background:#078b70;color:#fff;font-size:14px;font-weight:600;padding:12px 20px;cursor:pointer;transition:background .2s,transform .2s,box-shadow .2s}
+.org-onboarding .onboarding-cta:hover{background:#06775f;transform:translateY(-1px);box-shadow:0 6px 15px rgba(7,139,112,.18)}
+.org-onboarding .onboarding-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:16px}
+.org-onboarding .onboarding-steps,.org-onboarding .onboarding-locked{padding:20px}
+.org-onboarding .onboarding-steps ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.org-onboarding .onboarding-steps li{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid #e8eeeb;border-radius:10px;background:#fcfdfc}
+.org-onboarding .onboarding-steps li.current{border-color:#9ccbbb;background:#f2faf6}
+.org-onboarding .onboarding-steps li.done .step-marker{color:#23805e}
+.org-onboarding .step-marker{color:#a4b0ab;display:grid;place-items:center;margin-top:1px}
+.org-onboarding .onboarding-steps strong{display:block;font-size:13px;color:#31524a}
+.org-onboarding .onboarding-steps small{display:block;font-size:11px;color:#89968f;margin-top:2px}
+.org-onboarding .locked-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.org-onboarding .locked-item{display:flex;align-items:center;gap:11px;padding:12px;border:1px solid #e8eeeb;border-radius:10px;background:#f9fbfa;opacity:.85}
+.org-onboarding .locked-icon{width:36px;height:36px;border-radius:9px;background:#eaf3ef;color:#5f8a7c;display:grid;place-items:center;flex-shrink:0}
+.org-onboarding .locked-item strong{display:block;font-size:12px;color:#43534d}
+.org-onboarding .locked-item small{display:block;font-size:10px;color:#9aa59f;margin-top:2px}
+.org-onboarding .locked-lock{margin-left:auto;color:#a4b0ab;flex-shrink:0}
+@media(max-width:1100px){.org-onboarding .onboarding-grid{grid-template-columns:1fr}}
+@media(max-width:650px){.org-onboarding .locked-grid{grid-template-columns:1fr}}

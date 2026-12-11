@@ -1,0 +1,659 @@
+/* =========================================================
+   ORGANIZATION PROFILE
+========================================================= */
+
+.organization-profile-page {
+  width: 100%;
+  min-height: calc(100vh - 96px);
+
+  margin: 0;
+  padding: 28px 32px 45px;
+
+  background: #f7faf9;
+
+  color: #173f36;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.organization-profile-error {
+  max-width: 1250px;
+
+  margin: 0 auto 20px;
+
+  padding: 13px 16px;
+
+  border-radius: 10px;
+
+  background: #fff6f6;
+
+  border: 1px solid #efd3d3;
+
+  color: #a34b4b;
+
+  font-size: 13px;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.organization-profile-loading {
+  min-height: 350px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #71847d;
+
+  font-size: 14px;
+}
+
+
+/* =========================================================
+   MAIN TWO-COLUMN LAYOUT
+========================================================= */
+
+.organization-profile-content {
+  width: 100%;
+  max-width: 1250px;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns: 310px minmax(0, 1fr);
+
+  gap: 18px;
+
+  align-items: start;
+}
+
+
+/* =========================================================
+   LEFT SUMMARY CARD
+========================================================= */
+
+.organization-summary-card {
+  width: 100%;
+
+  padding: 32px 28px 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce9e4;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 5px 20px rgba(26, 69, 57, 0.05);
+}
+
+
+/* =========================================================
+   BIG ORGANIZATION ICON
+========================================================= */
+
+.organization-summary-icon {
+  width: 68px;
+  height: 68px;
+
+  margin-bottom: 26px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  background: #e3f3ed;
+
+  color: #078b70;
+}
+
+.organization-summary-icon svg {
+  stroke-width: 1.8;
+}
+
+
+/* =========================================================
+   ORGANIZATION NAME
+========================================================= */
+
+.organization-summary-card h2 {
+  margin: 0 0 30px;
+
+  color: #123f35;
+
+  font-size: 24px;
+
+  font-weight: 700;
+
+  line-height: 1.25;
+
+  letter-spacing: -0.3px;
+
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   SUMMARY INFORMATION
+========================================================= */
+
+.organization-summary-info {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+
+.organization-summary-item {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+}
+
+
+.summary-small-icon {
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #e8f5f0;
+
+  color: #078b70;
+}
+
+
+.organization-summary-item span {
+  display: block;
+
+  margin-bottom: 3px;
+
+  color: #71847d;
+
+  font-size: 13px;
+}
+
+
+.organization-summary-item strong {
+  display: block;
+
+  color: #244e44;
+
+  font-size: 14px;
+
+  font-weight: 500;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.summary-small-icon.status-icon {
+  color: #08a676;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.organization-summary-divider {
+  width: 100%;
+  height: 1px;
+
+  margin: 28px 0 20px;
+
+  background: #dce9e4;
+}
+
+
+/* =========================================================
+   REFRESH
+========================================================= */
+
+.organization-refresh-button {
+  width: 100%;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #078b70;
+
+  color: #ffffff;
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+.organization-refresh-button:hover:not(:disabled) {
+  background: #06775f;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 6px 15px rgba(7, 139, 112, 0.18);
+}
+
+
+.organization-refresh-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RIGHT DETAILS CARD
+========================================================= */
+
+.organization-details-card {
+  width: 100%;
+  min-width: 0;
+
+  padding: 28px 30px 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #dce9e4;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 5px 20px rgba(26, 69, 57, 0.05);
+}
+
+
+/* =========================================================
+   FORM GRID
+========================================================= */
+
+.organization-details-grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  column-gap: 24px;
+
+  row-gap: 20px;
+}
+
+
+/* =========================================================
+   FIELD
+========================================================= */
+
+.organization-field {
+  width: 100%;
+  min-width: 0;
+}
+
+
+.organization-field-full {
+  grid-column: 1 / -1;
+}
+
+
+/* =========================================================
+   LABEL
+========================================================= */
+
+.organization-field label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #285247;
+
+  font-size: 13px;
+
+  font-weight: 500;
+
+  line-height: 1.4;
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.organization-field input,
+.organization-field textarea {
+  width: 100%;
+
+  display: block;
+
+  box-sizing: border-box;
+
+  border: 1px solid #cfe0d9;
+
+  border-radius: 11px;
+
+  background: #fbfdfc;
+
+  color: #16463c;
+
+  font-family: inherit;
+
+  font-size: 14px;
+
+  line-height: 1.45;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.organization-field input {
+  height: 56px;
+
+  padding: 0 15px;
+}
+
+
+.organization-field textarea {
+  min-height: 112px;
+
+  padding: 14px 15px;
+
+  resize: vertical;
+}
+
+
+/* =========================================================
+   FOCUS
+========================================================= */
+
+.organization-field input:focus,
+.organization-field textarea:focus {
+  border-color: #76b7a3;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(7, 139, 112, 0.07);
+}
+
+
+/* =========================================================
+   EMPTY STATE
+========================================================= */
+
+.organization-empty-state {
+  min-height: 450px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  text-align: center;
+
+  color: #71847d;
+}
+
+
+.organization-empty-state svg {
+  margin-bottom: 15px;
+
+  color: #078b70;
+}
+
+
+.organization-empty-state h3 {
+  margin: 0 0 8px;
+
+  color: #244e44;
+
+  font-size: 19px;
+}
+
+
+.organization-empty-state p {
+  max-width: 420px;
+
+  margin: 0;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+========================================================= */
+
+@media (min-width: 1400px) {
+
+  .organization-profile-page {
+    padding-left: 38px;
+    padding-right: 38px;
+  }
+
+  .organization-profile-content {
+    max-width: 1320px;
+
+    grid-template-columns: 320px minmax(0, 1fr);
+
+    gap: 20px;
+  }
+
+  .organization-details-card {
+    padding: 30px 32px 32px;
+  }
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1050px) {
+
+  .organization-profile-page {
+    padding: 24px;
+  }
+
+  .organization-profile-content {
+    grid-template-columns: 270px minmax(0, 1fr);
+
+    gap: 16px;
+  }
+
+  .organization-summary-card {
+    padding: 26px 22px;
+  }
+
+  .organization-details-card {
+    padding: 23px;
+  }
+
+  .organization-details-grid {
+    column-gap: 16px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 800px) {
+
+  .organization-profile-page {
+    padding: 20px 16px 35px;
+  }
+
+  .organization-profile-content {
+    grid-template-columns: 1fr;
+  }
+
+  .organization-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .organization-field-full {
+    grid-column: auto;
+  }
+
+  .organization-summary-card {
+    padding: 25px;
+  }
+
+  .organization-details-card {
+    padding: 20px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .organization-profile-page {
+    padding: 16px 12px 30px;
+  }
+
+  .organization-summary-card,
+  .organization-details-card {
+    border-radius: 13px;
+  }
+
+  .organization-summary-card {
+    padding: 21px;
+  }
+
+  .organization-details-card {
+    padding: 17px;
+  }
+
+  .organization-summary-card h2 {
+    font-size: 21px;
+  }
+
+  .organization-field input {
+    height: 51px;
+  }
+}
+
+/* =========================================================
+   PROFILE FORM (shown until the profile is saved)
+========================================================= */
+
+.organization-form-intro {
+  margin: -8px 0 0;
+
+  color: #71847d;
+
+  font-size: 13px;
+
+  line-height: 1.6;
+}
+
+.organization-form-error {
+  max-width: none;
+
+  margin: 0 0 20px;
+}
+
+.required-mark {
+  color: #c0533f;
+}
+
+.organization-field select {
+  width: 100%;
+  height: 56px;
+
+  display: block;
+
+  box-sizing: border-box;
+
+  padding: 0 15px;
+
+  border: 1px solid #cfe0d9;
+
+  border-radius: 11px;
+
+  background: #fbfdfc;
+
+  color: #16463c;
+
+  font-family: inherit;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.organization-field select:focus {
+  border-color: #76b7a3;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 0 3px rgba(7, 139, 112, 0.07);
+}
+
+@media (max-width: 480px) {
+  .organization-field select {
+    height: 51px;
+  }
+}

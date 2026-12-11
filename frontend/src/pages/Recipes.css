@@ -1,0 +1,20 @@
+.recipes-page{margin-left:250px;padding:30px}.recipe-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.recipe-card{background:#fff;border:1px solid #e2ebe7;border-radius:12px;overflow:hidden}.recipe-image{height:105px;background:#edf5f0;display:grid;place-items:center;font-size:38px}.recipe-body{padding:14px}.recipe-body h3{font-size:13px;color:#31524a;margin:0}.recipe-body p{font-size:9px;color:#89968f;margin:5px 0 12px}.recipe-tags{display:flex;flex-wrap:wrap;gap:5px}.recipe-tags span{font-size:8px;padding:4px 6px;border-radius:12px;background:#f0f5f2;color:#648077}@media(max-width:900px){.recipes-page{margin-left:78px}.recipe-grid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.recipe-grid{grid-template-columns:1fr}}
+.recipe-tags button{margin-left:auto;border:0;background:transparent;color:#b75b4b;display:grid;place-items:center}
+.recipe-nutrition{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.recipe-nutrition span{font-size:10px;padding:3px 7px;border-radius:6px;background:#eef6f2;color:#31524a;font-weight:600}
+.recipe-ingredients{margin-top:12px;border-top:1px solid #edf1ef;padding-top:10px;font-size:11px;color:#4e665d}
+.recipe-ingredients strong{display:block;margin-bottom:6px;color:#31524a}
+.recipe-ingredients ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:6px}
+.recipe-ing-row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.recipe-ing-row small{color:#7d8b85}
+.recipe-ing-empty{font-size:11px;color:#89968f;padding:4px 0}
+.recipe-stock{display:inline-block;margin-left:6px;font-size:10px;padding:2px 6px;border-radius:999px;font-weight:600}
+.stock-ok{background:#e4f4ec;color:#2f7d5b}
+.stock-warn{background:#fff7e6;color:#9a6000}
+.stock-miss{background:#fff4f1;color:#b75b4b}
+.recipe-sub-btn{display:inline-flex;align-items:center;gap:4px;border:1px solid #d5e2dc;background:#f7faf8;color:#31524a;border-radius:7px;padding:3px 8px;font-size:10px;font-weight:600;cursor:pointer}
+.recipe-sub-box{margin-top:6px;padding:8px;border-radius:8px;background:#f7faf8;border:1px solid #e2ebe7}
+.recipe-sub-options{display:flex;flex-direction:column;gap:6px}
+.recipe-sub-option{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px;background:#fff;border:1px solid #e6ece9;border-radius:7px}
+.recipe-sub-option small{display:block;color:#6f7f78;font-size:10px}
+.recipe-sub-option button{padding:4px 10px;font-size:11px}

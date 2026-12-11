@@ -1,0 +1,1088 @@
+/* ============================================================
+   EDI SCHOOL PROFILE
+   Completely isolated from Dashboard CSS
+============================================================ */
+
+.school-profile-page,
+.school-profile-page * {
+  box-sizing: border-box;
+}
+
+.school-profile-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+
+  background: #fff8e9;
+  color: #075f50;
+
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+
+  overflow-x: hidden;
+}
+
+
+/* ============================================================
+   SIDEBAR
+============================================================ */
+
+.school-profile-page .school-profile-sidebar {
+  width: 262px;
+  min-width: 262px;
+  height: 100vh;
+
+  position: fixed;
+  left: 0;
+  top: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  background: #eef9f1;
+  border-right: 1px solid #dceee1;
+
+  z-index: 100;
+}
+
+
+/* BRAND */
+
+.school-profile-page .brand {
+  height: 112px;
+
+  display: flex;
+  align-items: center;
+
+  padding-left: 39px;
+  gap: 16px;
+}
+
+.school-profile-page .brand-icon {
+  width: 44px;
+  height: 44px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  background: #078b6b;
+}
+
+.school-profile-page .brand span {
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  letter-spacing: -1px;
+
+  color: #006b5b;
+}
+
+
+/* NAVIGATION */
+
+.school-profile-page .sidebar-nav {
+  padding: 21px 20px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+.school-profile-page .nav-item {
+  width: 100%;
+  height: 59px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 19px;
+
+  padding: 0 23px;
+
+  border: none;
+  border-radius: 14px;
+
+  background: transparent;
+
+  color: #3d756b;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.school-profile-page .nav-item:hover {
+  background: #dff3e5;
+  color: #007e65;
+}
+
+.school-profile-page .nav-item svg {
+  color: #3c8e7c;
+  flex-shrink: 0;
+}
+
+.school-profile-page .nav-item:first-child {
+  background: #d6f0dc;
+  color: #007c62;
+}
+
+
+/* SIDEBAR BOTTOM */
+
+.school-profile-page .sidebar-bottom {
+  margin-top: auto;
+
+  position: relative;
+
+  min-height: 190px;
+
+  padding: 25px 0 30px 57px;
+
+  color: #2e8e7a;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: 17px;
+  line-height: 24px;
+}
+
+.school-profile-page .heart {
+  position: absolute;
+
+  right: 66px;
+  top: 27px;
+
+  color: #ee88a6;
+
+  font-family: Arial, sans-serif;
+
+  font-size: 18px;
+}
+
+
+/* ============================================================
+   MAIN
+============================================================ */
+
+.school-profile-page .school-profile-main {
+  margin-left: 262px;
+
+  width: calc(100% - 262px);
+  min-width: 0;
+  min-height: 100vh;
+}
+
+
+/* ============================================================
+   HEADER
+============================================================ */
+
+.school-profile-page .school-profile-header {
+  width: 100%;
+  height: 98px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 48px 0 40px;
+
+  background: #fffdfa;
+
+  border-bottom: 1px solid #e7eee8;
+}
+
+.school-profile-page .header-spacer {
+  flex: 1;
+}
+
+.school-profile-page .header-right {
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+}
+
+.school-profile-page .notification {
+  position: relative;
+
+  margin-right: 17px;
+
+  color: #437d71;
+}
+
+.school-profile-page .notification span {
+  width: 7px;
+  height: 7px;
+
+  position: absolute;
+
+  right: 1px;
+  top: 0;
+
+  border-radius: 50%;
+
+  background: #e86d85;
+}
+
+.school-profile-page .avatar {
+  width: 49px;
+  height: 49px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e2f3e8;
+
+  color: #07856a;
+
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.school-profile-page .school-user {
+  min-width: 205px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.school-profile-page .school-user strong {
+  color: #075e53;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.school-profile-page .school-user small {
+  color: #7b9890;
+
+  font-size: 12px;
+}
+
+.school-profile-page .header-chevron {
+  color: #007c66;
+}
+
+
+/* ============================================================
+   CONTENT
+============================================================ */
+
+.school-profile-page .school-profile-content {
+  width: 100%;
+  min-width: 0;
+
+  padding: 31px 39px 50px;
+}
+
+.school-profile-page .back-button {
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  margin-bottom: 23px;
+
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #008568;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.school-profile-page .back-button:hover {
+  color: #006b56;
+}
+
+
+/* ============================================================
+   PROFILE CARD
+============================================================ */
+
+.school-profile-page .school-profile-card {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+
+  background: #ffffff;
+
+  border: 1px solid #dbe8e1;
+
+  border-radius: 25px;
+
+  padding: 29px 30px 31px;
+
+  box-shadow:
+    0 8px 30px rgba(33, 91, 70, 0.035);
+}
+
+
+/* ============================================================
+   PROFILE HEADER
+============================================================ */
+
+.school-profile-page .profile-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 50px;
+
+  padding: 8px 0 30px;
+}
+
+.school-profile-page .title-area {
+  display: flex;
+
+  gap: 18px;
+
+  flex: 1;
+
+  min-width: 0;
+}
+
+.school-profile-page .title-icon {
+  width: 58px;
+  height: 58px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #078b6d;
+
+  background: #ddf5e6;
+}
+
+.school-profile-page .title-area h1 {
+  margin: 1px 0 8px;
+
+  color: #006c5d;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 35px;
+
+  line-height: 1.1;
+
+  letter-spacing: -1px;
+}
+
+.school-profile-page .title-area p {
+  max-width: 590px;
+
+  margin: 0;
+
+  color: #6b8f86;
+
+  font-size: 14px;
+
+  line-height: 22px;
+}
+
+
+/* ============================================================
+   PROGRESS
+============================================================ */
+
+.school-profile-page .progress-area {
+  width: 465px;
+
+  flex-shrink: 0;
+
+  padding-top: 9px;
+}
+
+.school-profile-page .progress-labels {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 13px;
+
+  color: #087e68;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.school-profile-page .progress-track {
+  width: 100%;
+  height: 9px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #e2eee8;
+}
+
+.school-profile-page .progress-fill {
+  height: 100%;
+
+  border-radius: 20px;
+
+  background: #0a8d6c;
+
+  transition: width 0.3s ease;
+}
+
+
+/* ============================================================
+   FORM SECTIONS
+============================================================ */
+
+.school-profile-page .form-section {
+  width: 100%;
+  min-width: 0;
+
+  margin-top: 6px;
+
+  padding: 5px 0 18px;
+}
+
+.school-profile-page .section-heading {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+
+  margin: 10px 0 19px;
+}
+
+.school-profile-page .section-icon {
+  width: 47px;
+  height: 47px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #078c6d;
+
+  background: #e0f6e8;
+}
+
+.school-profile-page .section-heading h2 {
+  margin: 0;
+
+  white-space: nowrap;
+
+  color: #006d5e;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 24px;
+
+  font-weight: 700;
+}
+
+.school-profile-page .heading-line {
+  height: 1px;
+
+  flex: 1;
+
+  background: #dfeae5;
+}
+
+
+/* ============================================================
+   FORM GRID
+============================================================ */
+
+.school-profile-page .form-grid {
+  width: 100%;
+  min-width: 0;
+
+  display: grid;
+
+  gap: 20px;
+
+  margin-bottom: 19px;
+}
+
+.school-profile-page .three-columns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.school-profile-page .two-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+
+/* ============================================================
+   LOCATION
+============================================================ */
+
+.school-profile-page .location-grid {
+  width: 100%;
+  min-width: 0;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.7fr)
+    minmax(0, 0.8fr)
+    minmax(0, 0.9fr)
+    minmax(0, 0.9fr);
+
+  gap: 20px;
+
+  align-items: start;
+}
+
+
+/* ============================================================
+   FIELD
+============================================================ */
+
+.school-profile-page .field {
+  min-width: 0;
+}
+
+.school-profile-page .field label {
+  display: block;
+
+  margin: 0 0 8px 1px;
+
+  color: #075f54;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.school-profile-page .field label span {
+  color: #ed6d79;
+
+  margin-left: 3px;
+}
+
+
+/* ============================================================
+   INPUT
+============================================================ */
+
+.school-profile-page .input-wrapper {
+  width: 100%;
+  min-width: 0;
+
+  position: relative;
+
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+
+  border: 1px solid #cbded7;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.school-profile-page .input-wrapper:focus-within {
+  border-color: #50aa91;
+
+  box-shadow:
+    0 0 0 3px rgba(49, 155, 126, 0.08);
+}
+
+.school-profile-page .input-wrapper > svg {
+  flex-shrink: 0;
+
+  margin-left: 13px;
+
+  color: #408e7e;
+}
+
+.school-profile-page .input-wrapper input,
+.school-profile-page .input-wrapper select {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+
+  padding: 0 13px;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #315f58;
+
+  font-family: inherit;
+
+  font-size: 13px;
+}
+
+.school-profile-page .input-wrapper input::placeholder {
+  color: #91aaa4;
+}
+
+
+/* SELECT */
+
+.school-profile-page .input-wrapper select {
+  appearance: none;
+
+  cursor: pointer;
+
+  padding-right: 37px;
+}
+
+.school-profile-page .select-arrow {
+  position: absolute;
+
+  right: 12px;
+
+  pointer-events: none;
+
+  color: #538c80 !important;
+}
+
+
+/* ============================================================
+   TEXTAREA
+============================================================ */
+
+.school-profile-page .textarea-wrapper {
+  width: 100%;
+  min-width: 0;
+
+  min-height: 88px;
+
+  position: relative;
+
+  display: flex;
+  align-items: flex-start;
+
+  border: 1px solid #cbded7;
+
+  border-radius: 7px;
+
+  background: #ffffff;
+}
+
+.school-profile-page .textarea-wrapper:focus-within {
+  border-color: #50aa91;
+
+  box-shadow:
+    0 0 0 3px rgba(49, 155, 126, 0.08);
+}
+
+.school-profile-page .textarea-wrapper > svg {
+  flex-shrink: 0;
+
+  margin: 14px 0 0 13px;
+
+  color: #408e7e;
+}
+
+.school-profile-page .textarea-wrapper textarea {
+  width: 100%;
+  min-width: 0;
+
+  min-height: 86px;
+
+  padding: 13px;
+
+  border: none;
+  outline: none;
+
+  resize: vertical;
+
+  background: transparent;
+
+  color: #315f58;
+
+  font-family: inherit;
+
+  font-size: 13px;
+}
+
+.school-profile-page .textarea-wrapper textarea::placeholder {
+  color: #91aaa4;
+}
+
+
+/* ============================================================
+   HELPER
+============================================================ */
+
+.school-profile-page .helper {
+  display: block;
+
+  margin: 6px 1px 0;
+
+  color: #71938c;
+
+  font-size: 10px;
+
+  line-height: 15px;
+}
+
+
+/* ============================================================
+   MESSAGES
+============================================================ */
+
+.school-profile-page .error-message {
+  margin-top: 8px;
+  margin-bottom: 15px;
+
+  padding: 11px 15px;
+
+  border: 1px solid #f2c6cc;
+
+  border-radius: 8px;
+
+  background: #fff4f5;
+
+  color: #c34c5d;
+
+  font-size: 13px;
+}
+
+.school-profile-page .success-message {
+  margin-top: 8px;
+  margin-bottom: 15px;
+
+  padding: 11px 15px;
+
+  border: 1px solid #b9e4d2;
+
+  border-radius: 8px;
+
+  background: #f0fbf5;
+
+  color: #087d63;
+
+  font-size: 13px;
+}
+
+
+/* ============================================================
+   FOOTER
+============================================================ */
+
+.school-profile-page .form-footer {
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-top: 8px;
+}
+
+.school-profile-page .security-message {
+  min-height: 47px;
+
+  flex: 1;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 14px;
+
+  border: 1px solid #d7eee4;
+
+  border-radius: 8px;
+
+  background: #f1fbf6;
+
+  color: #438177;
+
+  font-size: 11px;
+}
+
+.school-profile-page .security-message svg {
+  flex-shrink: 0;
+
+  color: #078c6c;
+}
+
+
+/* BUTTONS */
+
+.school-profile-page .footer-actions {
+  display: flex;
+
+  gap: 14px;
+
+  flex-shrink: 0;
+}
+
+.school-profile-page .draft-button,
+.school-profile-page .complete-button {
+  height: 47px;
+
+  padding: 0 28px;
+
+  border-radius: 8px;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+
+/* DRAFT */
+
+.school-profile-page .draft-button {
+  min-width: 145px;
+
+  border: 1px solid #b6d6cb;
+
+  background: #ffffff;
+
+  color: #087b68;
+}
+
+.school-profile-page .draft-button:hover {
+  background: #f3fbf7;
+}
+
+
+/* COMPLETE */
+
+.school-profile-page .complete-button {
+  min-width: 210px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  border: none;
+
+  background: #078b69;
+
+  color: white;
+
+  box-shadow:
+    0 4px 10px rgba(0, 128, 94, 0.12);
+}
+
+.school-profile-page .complete-button:hover {
+  background: #057a5c;
+}
+
+.school-profile-page .complete-button:disabled {
+  opacity: 0.65;
+
+  cursor: not-allowed;
+}
+
+
+/* ============================================================
+   RESPONSIVE
+============================================================ */
+
+@media (max-width: 1250px) {
+
+  .school-profile-page .school-profile-sidebar {
+    width: 235px;
+    min-width: 235px;
+  }
+
+  .school-profile-page .school-profile-main {
+    margin-left: 235px;
+
+    width: calc(100% - 235px);
+  }
+
+  .school-profile-page .school-profile-content {
+    padding: 28px 25px 45px;
+  }
+
+  .school-profile-page .location-grid {
+    grid-template-columns:
+      minmax(0, 1.5fr)
+      minmax(0, 0.8fr)
+      minmax(0, 0.8fr);
+  }
+
+  .school-profile-page .address-field {
+    grid-column: span 3;
+  }
+
+  .school-profile-page .progress-area {
+    width: 350px;
+  }
+}
+
+
+@media (max-width: 1000px) {
+
+  .school-profile-page .school-profile-sidebar {
+    display: none;
+  }
+
+  .school-profile-page .school-profile-main {
+    margin-left: 0;
+
+    width: 100%;
+  }
+
+  .school-profile-page .three-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .school-profile-page .location-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .school-profile-page .address-field {
+    grid-column: span 2;
+  }
+
+  .school-profile-page .profile-header {
+    flex-direction: column;
+  }
+
+  .school-profile-page .progress-area {
+    width: 100%;
+  }
+}
+
+
+@media (max-width: 700px) {
+
+  .school-profile-page .school-profile-header {
+    height: 75px;
+
+    padding: 0 18px;
+  }
+
+  .school-profile-page .school-user {
+    display: none;
+  }
+
+  .school-profile-page .school-profile-content {
+    padding: 20px 14px 35px;
+  }
+
+  .school-profile-page .school-profile-card {
+    padding: 22px 18px;
+
+    border-radius: 18px;
+  }
+
+  .school-profile-page .title-area {
+    flex-direction: column;
+  }
+
+  .school-profile-page .title-area h1 {
+    font-size: 29px;
+  }
+
+  .school-profile-page .form-grid,
+  .school-profile-page .three-columns,
+  .school-profile-page .two-columns,
+  .school-profile-page .location-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .school-profile-page .address-field {
+    grid-column: span 1;
+  }
+
+  .school-profile-page .section-heading {
+    gap: 10px;
+  }
+
+  .school-profile-page .section-heading h2 {
+    font-size: 20px;
+  }
+
+  .school-profile-page .heading-line {
+    display: none;
+  }
+
+  .school-profile-page .form-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .school-profile-page .security-message {
+    width: 100%;
+  }
+
+  .school-profile-page .footer-actions {
+    width: 100%;
+  }
+
+  .school-profile-page .draft-button,
+  .school-profile-page .complete-button {
+    flex: 1;
+
+    min-width: 0;
+  }
+}

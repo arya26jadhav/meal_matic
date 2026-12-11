@@ -1,0 +1,505 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Caveat:wght@500;600&display=swap");
+
+/* ======================================================
+   ROOT
+   All classes start with mm- and are scoped under .mm-auth
+   so they cannot clash with the app's global styles.
+====================================================== */
+
+.mm-auth {
+  --mm-deep: #0f5c48;
+  --mm-primary: #158a68;
+  --mm-primary-dark: #0c7456;
+  --mm-accent: #5fa67f;
+  --mm-text: #1f4b40;
+  --mm-muted: #5f7f76;
+  --mm-border: #d9e7de;
+
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(360px, 0.95fr);
+  background: linear-gradient(170deg, #f7fbf6 0%, #eef7ef 100%);
+  font-family: "DM Sans", sans-serif;
+  color: var(--mm-text);
+}
+
+.mm-auth *,
+.mm-auth *::before,
+.mm-auth *::after {
+  box-sizing: border-box;
+}
+
+.mm-auth h1,
+.mm-auth h2,
+.mm-auth p,
+.mm-auth ul,
+.mm-auth li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+
+/* ======================================================
+   LEFT PANEL
+====================================================== */
+
+.mm-left {
+  position: relative;
+  min-height: 100vh;
+  padding: 30px 56px;
+  overflow: hidden;
+}
+
+.mm-left > *:not(.mm-blob) {
+  position: relative;
+  z-index: 1;
+}
+
+/* decorative shapes */
+
+.mm-blob {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.mm-blob-tray {
+  left: 40%;
+  top: 22%;
+  width: 62%;
+  height: 62%;
+  background: #dcefe2;
+  opacity: 0.7;
+  border-radius: 48% 52% 40% 60% / 55% 40% 60% 45%;
+  filter: blur(1px);
+}
+
+.mm-blob-corner {
+  right: -90px;
+  top: -110px;
+  width: 300px;
+  height: 260px;
+  border-radius: 50%;
+  background: #d8ecdc;
+  opacity: 0.8;
+}
+
+.mm-blob-bottom {
+  left: -110px;
+  bottom: -150px;
+  width: 340px;
+  height: 320px;
+  border-radius: 50%;
+  background: #d5ead9;
+  opacity: 0.75;
+}
+
+
+/* Brand */
+
+.mm-auth .mm-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mm-auth .mm-brand-mark {
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #1b9a74, #0c7456);
+  box-shadow: 0 8px 18px rgba(12, 116, 86, 0.22);
+}
+
+.mm-auth .mm-brand-name {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--mm-deep);
+  white-space: nowrap;
+}
+
+.mm-auth .mm-brand-sub {
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--mm-muted);
+  white-space: nowrap;
+}
+
+
+/* Hero */
+
+.mm-auth .mm-hero {
+  margin-top: 4.5vh;
+}
+
+.mm-auth .mm-hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(38px, 4.1vw, 60px);
+  line-height: 1.06;
+  font-weight: 800;
+  color: var(--mm-deep);
+}
+
+.mm-auth .mm-hero h1 span {
+  color: var(--mm-accent);
+}
+
+.mm-auth .mm-hero p {
+  margin-top: 14px;
+  font-size: clamp(16px, 1.4vw, 20px);
+  line-height: 1.45;
+  color: #2f5e53;
+}
+
+
+/* Tray photo: placed like the design, sitting over the decorative shape */
+
+.mm-auth .mm-tray-img {
+  position: absolute !important;
+  left: 40%;
+  top: 27%;
+  width: 60%;
+  height: auto;
+  mix-blend-mode: multiply;
+  z-index: 1;
+}
+
+
+/* Benefits */
+
+.mm-auth .mm-benefits {
+  position: absolute;
+  left: 56px;
+  top: 56%;
+  display: grid;
+  gap: 16px;
+  width: 340px;
+  z-index: 1;
+}
+
+.mm-auth .mm-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.mm-auth .mm-benefit-icon {
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e1f1e7;
+  color: var(--mm-primary);
+}
+
+.mm-auth .mm-benefits strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--mm-deep);
+}
+
+.mm-auth .mm-benefits small {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--mm-muted);
+}
+
+
+/* Tagline: handwritten, along the bottom */
+
+.mm-auth .mm-tagline {
+  position: absolute;
+  left: 40%;
+  bottom: 26px;
+  font-family: "Caveat", cursive;
+  font-size: 22px;
+  font-weight: 500;
+  color: #5f9e7f;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.mm-auth .mm-tagline span {
+  margin: 0 6px;
+  color: #5f9e7f;
+}
+
+.mm-auth .mm-tagline-heart {
+  display: inline-block;
+  margin-left: 8px;
+  vertical-align: -2px;
+  color: #5f9e7f;
+}
+
+
+/* ======================================================
+   RIGHT PANEL / CARD
+====================================================== */
+
+.mm-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 48px;
+}
+
+.mm-auth .mm-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 44px 42px 36px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid var(--mm-border);
+  border-radius: 26px;
+  box-shadow: 0 24px 56px rgba(15, 92, 72, 0.08);
+}
+
+.mm-mobile-logo {
+  display: none;
+  justify-content: center;
+  margin-bottom: 22px;
+}
+
+.mm-heading {
+  text-align: center;
+}
+
+/* leaf icon at the top of the card, no background circle */
+.mm-heading-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--mm-primary);
+}
+
+.mm-auth .mm-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: var(--mm-deep);
+}
+
+.mm-auth .mm-heading p {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--mm-muted);
+}
+
+
+/* Form */
+
+.mm-auth .mm-form {
+  margin-top: 30px;
+  display: grid;
+  gap: 16px;
+}
+
+.mm-auth .mm-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 56px;
+  padding: 0 18px;
+  border: 1px solid var(--mm-border);
+  border-radius: 14px;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mm-auth .mm-input:focus-within {
+  border-color: var(--mm-accent);
+  box-shadow: 0 0 0 4px rgba(95, 166, 127, 0.15);
+}
+
+.mm-auth .mm-input-icon {
+  display: flex;
+  flex: 0 0 auto;
+  color: #6f8f86;
+  margin-right: 14px;
+}
+
+.mm-auth .mm-input input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  color: var(--mm-text);
+}
+
+.mm-auth .mm-input input::placeholder {
+  color: #94aaa3;
+}
+
+.mm-auth .mm-toggle {
+  flex: 0 0 auto;
+  display: flex;
+  padding: 4px;
+  border: none;
+  background: transparent;
+  color: #6f8f86;
+  cursor: pointer;
+}
+
+.mm-auth .mm-error {
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #fdecea;
+  color: #b3372b;
+  font-size: 14px;
+}
+
+.mm-auth .mm-submit {
+  height: 56px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #17926f, var(--mm-primary-dark));
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 12px 24px rgba(12, 116, 86, 0.25);
+  transition: transform 0.1s, filter 0.2s;
+}
+
+.mm-auth .mm-submit:hover {
+  filter: brightness(1.05);
+}
+
+.mm-auth .mm-submit:active {
+  transform: translateY(1px);
+}
+
+.mm-auth .mm-submit:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+
+/* Divider and switch */
+
+.mm-auth .mm-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 26px 0 20px;
+  color: #9aaca6;
+  font-size: 13px;
+}
+
+.mm-auth .mm-divider::before,
+.mm-auth .mm-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--mm-border);
+}
+
+.mm-auth .mm-switch {
+  text-align: center;
+  font-size: 15px;
+  color: var(--mm-muted);
+}
+
+.mm-auth .mm-switch button {
+  margin-left: 4px;
+  padding: 0;
+  border: none;
+  background: none;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--mm-primary);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-height: 820px) {
+  .mm-auth .mm-benefits {
+    top: 52%;
+    gap: 12px;
+  }
+
+  .mm-auth .mm-benefit-icon {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+  }
+
+  .mm-auth .mm-tray-img {
+    top: 24%;
+    width: 56%;
+  }
+}
+
+@media (max-width: 1100px) {
+  .mm-auth .mm-benefits {
+    width: 300px;
+  }
+
+  .mm-auth .mm-tagline {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 960px) {
+  .mm-auth {
+    grid-template-columns: 1fr;
+  }
+
+  .mm-left {
+    display: none;
+  }
+
+  .mm-right {
+    padding: 32px 20px;
+    min-height: 100vh;
+  }
+
+  .mm-mobile-logo {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .mm-auth .mm-card {
+    padding: 32px 22px 28px;
+  }
+
+  .mm-auth .mm-heading h2 {
+    font-size: 32px;
+  }
+}

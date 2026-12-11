@@ -1,0 +1,279 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap");
+
+/* =====================================================================
+   UNIFIED SIDEBAR  (School portal + Organization portal)
+   One design, one colour palette, used on every page.
+   All class names are prefixed with `edi-` so they can never clash with
+   the page-specific stylesheets.
+   ===================================================================== */
+
+:root {
+  --edi-sidebar-w: 262px;
+  --edi-sidebar-w-collapsed: 70px;
+}
+
+/* ---------- Shell ---------- */
+.edi-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: var(--edi-sidebar-w);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #e7f5ea;
+  font-family: "DM Sans", "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(circle at 12% 96%, rgba(72, 158, 116, 0.22), transparent 38%),
+    linear-gradient(180deg, #144d46 0%, #104c42 55%, #145044 100%);
+}
+
+/* ---------- Brand ---------- */
+.edi-sidebar-brand {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 22px 22px;
+}
+
+.edi-sidebar-logo {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+.edi-sidebar-logo svg {
+  display: block;
+}
+
+.edi-sidebar-title {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-size: 27px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.5px;
+  color: #eaf6ea;
+}
+
+.edi-sidebar-portal {
+  margin-top: 5px;
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #eaf6ea;
+}
+
+/* ---------- Navigation ---------- */
+.edi-sidebar-nav {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 6px 12px 10px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+
+.edi-sidebar-nav::-webkit-scrollbar {
+  width: 5px;
+}
+
+.edi-sidebar-nav::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+  border-radius: 10px;
+}
+
+.edi-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 41px;
+  margin: 3px 0;
+  padding: 0 16px;
+  border-radius: 12px;
+  color: #e4f3e7;
+  font-size: 14.5px;
+  font-weight: 500;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.18s ease, color 0.18s ease;
+  box-sizing: border-box;
+}
+
+.edi-nav-item svg {
+  flex-shrink: 0;
+  color: #dff2e3;
+}
+
+.edi-nav-item span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.35;
+}
+
+a.edi-nav-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+}
+
+.edi-nav-item.active {
+  background: rgba(202, 238, 213, 0.22);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(202, 238, 213, 0.08);
+}
+
+.edi-nav-item.active svg {
+  color: #ffffff;
+}
+
+/* Locked item (profile not completed yet) */
+.edi-nav-locked {
+  opacity: 0.5;
+  cursor: not-allowed;
+  user-select: none;
+}
+
+.edi-nav-locked .edi-nav-lock {
+  margin-left: auto;
+}
+
+/* ---------- Footer (tagline + leaves) ---------- */
+.edi-sidebar-footer {
+  position: relative;
+  flex-shrink: 0;
+  height: 155px;
+  pointer-events: none;
+}
+
+.edi-sidebar-leaves {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.edi-sidebar-tagline {
+  position: absolute;
+  left: 30px;
+  top: 14px;
+  font-family: "Caveat", "Segoe Script", "Bradley Hand", "Brush Script MT", cursive;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: #e4f3e7;
+  transform: rotate(-4deg);
+  transform-origin: left top;
+}
+
+.edi-sidebar-tagline span {
+  display: block;
+  white-space: nowrap;
+}
+
+.edi-sidebar-heart {
+  font-style: normal;
+  font-size: 14px;
+  margin-left: 4px;
+  color: #cdeed6;
+}
+
+.edi-sidebar-underline {
+  display: block;
+  width: 118px;
+  height: 2px;
+  margin: 6px 0 0 14px;
+  border-radius: 2px;
+  background: rgba(228, 243, 231, 0.7);
+  transform: rotate(-2deg);
+}
+
+/* shorter screens: tighten things so every link stays reachable */
+@media (max-height: 820px) {
+  .edi-sidebar-brand {
+    padding: 20px 22px 12px;
+  }
+
+  .edi-sidebar-footer {
+    height: 120px;
+  }
+
+  .edi-sidebar-tagline {
+    top: 8px;
+    font-size: 19px;
+  }
+
+  .edi-nav-item {
+    height: 38px;
+    margin: 2px 0;
+  }
+}
+
+/* =====================================================================
+   PAGE OFFSET
+   Every page reserves room for the sidebar next to its main area.
+   The sidebar width now lives in ONE place (--edi-sidebar-w) and the
+   page content areas follow it, so nothing overlaps or leaves a gap.
+   (The Organization portal handles its own offset in OrganizationLayout.css.)
+   ===================================================================== */
+.school-dashboard > .main-content,
+.enrollment-page > .main-content,
+.wastage-page > .main-content,
+.meal-page > .main-content,
+.calendar-main,
+.attendance-main,
+.meal-main,
+.feedback-main,
+.org-main,
+.monthly-main,
+.school-profile-main {
+  margin-left: var(--edi-sidebar-w) !important;
+  width: calc(100% - var(--edi-sidebar-w)) !important;
+}
+
+/* ---------- Narrow screens: icon-only rail ---------- */
+@media (max-width: 900px) {
+  :root {
+    --edi-sidebar-w: var(--edi-sidebar-w-collapsed);
+  }
+
+  .edi-sidebar-brand {
+    justify-content: center;
+    padding: 22px 0 16px;
+  }
+
+  .edi-sidebar-brand-text,
+  .edi-sidebar-footer,
+  .edi-nav-item span,
+  .edi-nav-item .edi-nav-lock {
+    display: none;
+  }
+
+  .edi-sidebar-logo,
+  .edi-sidebar-logo svg {
+    width: 40px;
+    height: 40px;
+  }
+
+  .edi-sidebar-nav {
+    padding: 6px 8px 10px;
+  }
+
+  .edi-nav-item {
+    justify-content: center;
+    padding: 0;
+  }
+
+  .edi-nav-item[aria-disabled="true"] svg:nth-of-type(2),
+  .edi-nav-locked svg:nth-of-type(2) {
+    display: none;
+  }
+}

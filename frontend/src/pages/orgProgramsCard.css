@@ -1,0 +1,51 @@
+/* ======================================================
+   MEAL PROGRAM ORGANIZATIONS card (school dashboard)
+   Compact version. Change the numbers here to adjust size.
+====================================================== */
+
+.school-dashboard .org-programs-card {
+  margin-bottom: 14px;
+  padding: 12px 16px;
+}
+
+.school-dashboard .org-programs-label {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.school-dashboard .org-program-item {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #e6eeea;
+}
+
+.school-dashboard .org-program-item h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.school-dashboard .org-program-chips {
+  margin: 4px 0 2px;
+}
+
+.school-dashboard .org-program-chips span {
+  padding: 3px 8px;
+  font-size: 11px;
+}
+
+.school-dashboard .org-program-meta {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  opacity: 0.8;
+}
+
+.school-dashboard .org-program-empty {
+  margin: 6px 0 0;
+  font-size: 13px;
+  opacity: 0.8;
+}

@@ -1,0 +1,10 @@
+entity_type,source_name,source_url,what_it_can_support,limits
+school,UDISE+ official portal,https://udiseplus.gov.in/,School identity and official UDISE identifiers,Use records available through authorized public download/search; do not fabricate missing fields
+school,Open Government Data UDISE+ catalogue,https://www.data.gov.in/catalog/unified-district-information-system-education-plus-udise-plus,Published education datasets and metadata,Some resources are aggregate-only and may not provide individual school records
+organization,NGO Darpan,https://ngodarpan.gov.in/,Publicly registered NGO identity where available,Not all food-service organizations are NGOs; verify exact registry entry
+nutrition_standard,PM POSHAN norms/material cost,https://pmposhan.education.gov.in/Meal%20Provision.html,Food norms and policy material-cost rates,Not a local supplier quote or school-specific budget
+recipe,PM POSHAN scheme guidelines,https://pmposhan.education.gov.in/Files/Guidelines/2023/Guidelines%20on%20PM%20POSHAN%20SCHEME.pdf,Menu rules and examples; states authorize indicative menus,Generic example dishes are not state approval
+ingredient,ICMR-NIN IFCT 2017,https://www.nin.res.in/ebooks/IFCT2017_16122024.pdf,Authoritative Indian raw food nutrient composition,Match food identity and raw/cooked basis; not every processed/fortified food is included
+recipe,Indian Nutrient Databank,https://www.anuvaad.org.in/indian-nutrient-databank/,Published Indian recipe nutrient records and serving bases,Check license/terms and retain recipe identifiers and citations
+meal_operations,PM POSHAN statewise monitoring,https://pmposhan.education.gov.in/Statewise%20Data.html,State/UT program monitoring context,Not a per-school delivery/attendance history
+procurement,PM POSHAN food-grain allocations,https://pmposhan.education.gov.in/Food%20Grain.html,Official allocations and dated orders,Not a local market rate or proof of delivery

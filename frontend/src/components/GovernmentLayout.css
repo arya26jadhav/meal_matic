@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap");
+
+.gov-shell {
+  --green-900: #0b4a37;
+  --green-800: #115a43;
+  --green-700: #17694f;
+  --green-600: #1f7a5a;
+  --green-200: #cfe6da;
+  --green-100: #e3f2ea;
+  --green-50: #f0f8f4;
+  --ink: #17332a;
+  --muted: #5f7a6f;
+  --line: #dbe8e1;
+  --amber: #e8a317;
+  --red: #d64545;
+  --blue: #3b82c4;
+  display: flex;
+  min-height: 100vh;
+  background: var(--green-50);
+  color: var(--ink);
+  font-family: Inter, system-ui, sans-serif;
+}
+.gov-shell h1, .gov-shell h2, .gov-shell h3 { font-family: Lora, Georgia, serif; margin: 0; }
+.gov-shell button { font-family: inherit; cursor: pointer; }
+
+/* Sidebar */
+.gov-sidebar {
+  width: 240px; flex-shrink: 0; height: 100vh; position: sticky; top: 0;
+  display: flex; flex-direction: column;
+  background: var(--green-900); color: #e8f5ee; overflow-y: auto;
+}
+.gov-brand { display: flex; align-items: center; gap: 12px; padding: 22px 20px 12px; }
+.gov-brand strong { display: block; font-family: Lora, serif; font-size: 24px; letter-spacing: 1px; }
+.gov-brand small { font-size: 12px; opacity: .8; }
+.gov-logo {
+  width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+  border: 2px solid #e8f5ee;
+}
+.gov-sidebar-label { margin: 6px 20px 8px; font-size: 11px; letter-spacing: .08em; opacity: .7; }
+.gov-nav { display: flex; flex-direction: column; gap: 2px; padding: 0 12px; }
+.gov-nav-item {
+  display: flex; align-items: center; gap: 12px; padding: 10px 12px;
+  border-radius: 10px; color: #e8f5ee; text-decoration: none; font-size: 14px;
+}
+.gov-nav-item span { flex: 1; }
+.gov-nav-item:not(.is-disabled):hover { background: rgba(255, 255, 255, .08); }
+.gov-nav-item.is-active { background: var(--green-700); font-weight: 600; }
+.gov-nav-item.is-disabled { opacity: .65; cursor: default; }
+.gov-nav-lock { opacity: .8; }
+.gov-sidebar-foot { margin-top: auto; padding: 24px 20px; }
+.gov-sidebar-foot p { font-family: Lora, serif; font-style: italic; font-size: 15px; line-height: 1.35; margin: 8px 0 0; opacity: .9; }
+
+/* Main */
+.gov-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.gov-topbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 16px 28px; background: #fff; border-bottom: 1px solid var(--line);
+}
+.gov-topbar h1 { font-size: 22px; color: var(--green-900); }
+.gov-topbar p { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.gov-topbar-right { display: flex; align-items: center; gap: 18px; }
+.gov-bell { position: relative; background: none; border: 0; color: var(--green-800); padding: 6px; }
+.gov-bell i { position: absolute; top: 4px; right: 5px; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+.gov-user { position: relative; border-left: 1px solid var(--line); padding-left: 18px; }
+.gov-user-btn { display: flex; align-items: center; gap: 10px; background: none; border: 0; color: var(--ink); }
+.gov-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--green-800); color: #fff; display: grid; place-items: center; }
+.gov-user-text { text-align: left; line-height: 1.25; }
+.gov-user-text strong { display: block; font-size: 14px; }
+.gov-user-text small { font-size: 12px; color: var(--green-600); font-weight: 500; }
+.gov-menu { position: absolute; right: 0; top: 52px; background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 24px rgba(11, 74, 55, .12); z-index: 5; }
+.gov-menu button { background: none; border: 0; padding: 10px 24px; font-size: 14px; }
+.gov-content { padding: 24px 28px 36px; }
+
+@media (max-width: 860px) {
+  .gov-sidebar { width: 72px; }
+  .gov-brand span:last-child, .gov-sidebar-label, .gov-nav-item span, .gov-nav-lock, .gov-sidebar-foot p { display: none; }
+  .gov-nav-item { justify-content: center; }
+  .gov-user-text { display: none; }
+  .gov-content { padding: 18px 16px; }
+}
+
+.gov-sidebar-logout{display:flex;align-items:center;gap:10px;width:100%;margin-top:12px;padding:10px 14px;border:0;border-radius:10px;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}.gov-sidebar-logout:hover{background:rgba(255,255,255,.12)}

@@ -1,0 +1,101 @@
+/* ======================================================
+   AVATAR MENU (top right)
+   Put this file in src/styles/organization/.
+====================================================== */
+
+.org-user-menu-wrap {
+  position: relative;
+}
+
+/* Reset the avatar block so it behaves like a button */
+.org-user-trigger {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 6px;
+  margin: 0;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.org-user-trigger:hover,
+.org-user-trigger[aria-expanded="true"] {
+  background: rgba(15, 123, 95, 0.08);
+}
+
+.org-user-caret {
+  color: #6b7f78;
+  transition: transform 0.15s;
+}
+
+.org-user-trigger[aria-expanded="true"] .org-user-caret {
+  transform: rotate(180deg);
+}
+
+.org-user-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 200;
+  min-width: 220px;
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid #dde8e1;
+  border-radius: 14px;
+  box-shadow: 0 16px 36px rgba(15, 80, 65, 0.14);
+}
+
+.org-user-menu-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 12px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #1f3d37;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.org-user-menu-item:hover {
+  background: #f1f7f3;
+}
+
+.org-user-menu-item.danger {
+  color: #b3372b;
+}
+
+.org-user-menu-item.danger:hover {
+  background: #fdecea;
+}
+
+
+/* ======================================================
+   SIDEBAR LOGOUT
+   Matches the other sidebar items.
+====================================================== */
+
+.org-sidebar-logout {
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.org-sidebar-logout:hover {
+  background: rgba(255, 255, 255, 0.08);
+}

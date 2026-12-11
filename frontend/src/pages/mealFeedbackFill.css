@@ -1,0 +1,85 @@
+/* ======================================================
+   MEAL FEEDBACK PAGE - vertical size increase only
+   Loaded after ../styles/mealFeedback.css
+   Layout and column widths are unchanged.
+====================================================== */
+
+/* Fill the screen height so there is no empty band at the bottom */
+
+.feedback-main {
+  min-height: 100vh;
+}
+
+.feedback-content {
+  min-height: calc(100vh - 92px);
+  padding-top: 36px;
+  padding-bottom: 40px;
+}
+
+/* Hero: taller */
+
+.feedback-hero {
+  padding-top: 44px;
+  padding-bottom: 44px;
+}
+
+/* Cards: taller */
+
+.feedback-card {
+  padding-top: 34px;
+  padding-bottom: 34px;
+}
+
+/* Meal select: taller box */
+
+.feedback-select-wrapper select {
+  height: 60px;
+}
+
+/* Ratings: taller rating boxes */
+
+.rating-box {
+  min-height: 160px;
+  padding-top: 26px;
+  padding-bottom: 26px;
+}
+
+.ratings-grid {
+  margin-top: 26px;
+}
+
+.star-button svg {
+  width: 30px;
+  height: 30px;
+}
+
+/* Details: taller empty area */
+
+.empty-details {
+  min-height: 240px;
+}
+
+.detail-row {
+  padding-top: 22px;
+  padding-bottom: 22px;
+}
+
+/* Comments box: taller */
+
+.comments-card textarea {
+  min-height: 200px;
+}
+
+/* Submit button: taller */
+
+.feedback-submit {
+  height: 64px;
+}
+
+/* Cards stretch vertically to fill the screen */
+
+.feedback-left .ratings-card,
+.feedback-right .details-card,
+.feedback-right .comments-card {
+  flex: 1;
+}

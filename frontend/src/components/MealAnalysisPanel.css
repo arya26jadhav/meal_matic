@@ -1,0 +1,32 @@
+.map-card { border: 1px solid #e4e8e5; border-radius: 12px; padding: 14px 16px; margin: 12px 0; background: #fbfcfb; font-size: 13px; color: #26322b; }
+.map-card h3 { margin: 0 0 8px; font-size: 14px; }
+.map-muted { color: #6b776f; font-size: 12px; }
+.map-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.map-chip { background: #eef3ef; border-radius: 999px; padding: 3px 10px; font-size: 12px; }
+.map-score-row { display: flex; align-items: center; gap: 16px; margin-bottom: 10px; }
+.map-ring { --p: 0; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(var(--c, #1f9d55) calc(var(--p) * 1%), #e6ebe7 0); flex: none; }
+.map-ring > div { width: 64px; height: 64px; border-radius: 50%; background: #fff; display: grid; place-items: center; text-align: center; }
+.map-ring strong { font-size: 20px; line-height: 1; }
+.map-ring small { font-size: 10px; color: #6b776f; }
+.map-status { display: inline-block; padding: 3px 10px; border-radius: 999px; font-weight: 600; font-size: 12px; }
+.map-status.good { background: #e3f6ea; color: #14773f; }
+.map-status.moderate { background: #fff3d6; color: #8a5a00; }
+.map-status.bad { background: #fde5e3; color: #a3261c; }
+.map-status.neutral { background: #eceff1; color: #455a64; }
+.map-table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+.map-table th, .map-table td { text-align: left; padding: 5px 6px; border-bottom: 1px solid #edf0ee; font-size: 12.5px; }
+.map-table th { color: #6b776f; font-weight: 600; }
+.map-bar { height: 6px; border-radius: 3px; background: #e6ebe7; overflow: hidden; min-width: 60px; }
+.map-bar > i { display: block; height: 100%; background: #1f9d55; }
+.map-bar.low > i { background: #d9534f; }
+.map-bar.mid > i { background: #e0a100; }
+.map-st-present { color: #14773f; font-weight: 600; }
+.map-st-partial { color: #8a5a00; font-weight: 600; }
+.map-st-missing { color: #a3261c; font-weight: 600; }
+.map-st-unclear { color: #6b776f; }
+.map-flag { display: flex; gap: 8px; padding: 6px 8px; border-radius: 8px; margin: 4px 0; font-size: 12.5px; }
+.map-flag.high { background: #fde5e3; } .map-flag.medium { background: #fff3d6; } .map-flag.low { background: #eef3ef; }
+.map-breakdown { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin: 8px 0; }
+.map-breakdown div { background: #fff; border: 1px solid #e4e8e5; border-radius: 8px; padding: 6px 8px; }
+.map-breakdown span { display: block; color: #6b776f; font-size: 11px; }

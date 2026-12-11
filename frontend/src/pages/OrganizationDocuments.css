@@ -1,0 +1,47 @@
+.odoc-page { max-width: 980px; margin: 0 auto; padding: 28px 0 40px; color: #173f36; }
+.odoc-head { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 20px; }
+.odoc-head h2 { margin: 0 0 4px; font-size: 22px; }
+.odoc-head p { margin: 0; color: #6f8279; font-size: 14px; line-height: 1.5; }
+.odoc-head-icon { flex: 0 0 auto; width: 48px; height: 48px; border-radius: 14px; background: #eef6f1; color: #0b7d5f; display: grid; place-items: center; }
+.odoc-muted { color: #6f8279; font-size: 14px; }
+.odoc-error { margin: 0 0 14px; padding: 11px 14px; border-radius: 10px; background: #fff6f6; border: 1px solid #efd3d3; color: #a34b4b; font-size: 13px; }
+
+.odoc-summary { background: #fff; border: 1px solid #e0e9e4; border-radius: 14px; padding: 16px 18px; margin-bottom: 16px; font-size: 14px; }
+.odoc-summary small { display: block; margin-top: 4px; color: #6f8279; font-size: 12.5px; }
+.odoc-bar { height: 8px; border-radius: 99px; background: #e6efea; margin-top: 12px; overflow: hidden; }
+.odoc-bar i { display: block; height: 100%; background: #0b7d5f; border-radius: 99px; transition: width .3s; }
+
+.odoc-card { background: #fff; border: 1px solid #e0e9e4; border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
+.odoc-card-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.odoc-card h3 { margin: 0 0 3px; font-size: 15.5px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.odoc-card-head p { margin: 0 0 12px; color: #6f8279; font-size: 13px; }
+.odoc-tag { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 99px; }
+.odoc-tag.req { background: #fde3e3; color: #c23b3b; }
+.odoc-tag.opt { background: #e8edf5; color: #52627a; }
+.odoc-status { display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+.odoc-status.ok { color: #1c7a4f; }
+.odoc-status.warn { color: #a77408; }
+
+.odoc-file { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid #e0e9e4; border-radius: 10px; background: #f7faf9; margin-bottom: 10px; }
+.odoc-file-icon { color: #0b7d5f; flex: 0 0 auto; }
+.odoc-file-info { flex: 1; min-width: 0; }
+.odoc-file-info strong { display: block; font-size: 14px; }
+.odoc-file-info small { color: #6f8279; font-size: 12px; word-break: break-word; }
+.odoc-expired { color: #c23b3b; font-weight: 600; }
+.odoc-file-actions { display: flex; gap: 6px; flex: 0 0 auto; }
+.odoc-file-actions .secondary-button, .odoc-upload-btn { height: 34px; padding: 0 12px; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+.odoc-danger { color: #c23b3b; }
+
+.odoc-form { border: 1px dashed #b7cfc4; border-radius: 10px; padding: 14px; background: #f7faf9; }
+.odoc-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.odoc-full { grid-column: 1 / -1; }
+.odoc-field { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; color: #4d6259; }
+.odoc-field input { height: 38px; padding: 0 10px; border: 1px solid #d3e0d9; border-radius: 8px; font: inherit; font-size: 14px; background: #fff; }
+.odoc-field input[type="file"] { padding: 6px 10px; height: auto; }
+.odoc-form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.odoc-form-actions button { height: 36px; display: inline-flex; align-items: center; gap: 6px; }
+
+@media (max-width: 640px) {
+  .odoc-form-grid { grid-template-columns: 1fr; }
+  .odoc-file { flex-wrap: wrap; }
+}

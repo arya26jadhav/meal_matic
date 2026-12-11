@@ -1,0 +1,80 @@
+.gp-banner {
+  display: flex; align-items: center; gap: 18px; padding: 18px 22px;
+  background: var(--green-100); border: 1px solid var(--green-200); border-radius: 16px;
+  margin-bottom: 20px;
+}
+.gp-banner-icon {
+  width: 68px; height: 68px; border-radius: 16px; display: grid; place-items: center;
+  background: var(--green-800); color: #fff; flex-shrink: 0;
+}
+.gp-banner h2 { font-size: 26px; color: var(--green-900); }
+.gp-banner p { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+.gp-pill {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 16px; border-radius: 12px; background: #fff; border: 1px solid var(--green-200);
+  color: var(--green-800); font-weight: 600; font-size: 14px;
+}
+
+.gp-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px; align-items: start; }
+.gp-card, .gp-why { background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+.gp-card { padding: 24px 28px 28px; }
+
+.gp-steps { list-style: none; margin: 0 0 22px; padding: 0 0 18px; display: flex; gap: 28px; border-bottom: 1px solid var(--line); }
+.gp-steps li { display: flex; align-items: center; gap: 10px; font-size: 14px; }
+.gp-steps li:first-child { flex: 1; }
+.gp-step-dot {
+  width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+  font-weight: 600; background: #e3e8e5; color: var(--muted); flex-shrink: 0;
+}
+.is-current .gp-step-dot { background: var(--green-800); color: #fff; }
+.is-current > div { flex: 1; }
+.is-locked { color: var(--muted); }
+.is-locked strong { display: inline-flex; align-items: center; gap: 6px; font-weight: 500; }
+.gp-bar { height: 4px; border-radius: 4px; background: #e3e8e5; margin-top: 8px; overflow: hidden; }
+.gp-bar i { display: block; height: 100%; background: #25b36b; transition: width .25s; }
+
+.gp-heading { display: flex; align-items: center; gap: 10px; font-size: 24px; color: var(--green-900); }
+.gp-sub { margin: 4px 0 20px; color: var(--muted); font-size: 14px; }
+
+.gp-form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; }
+.gp-field label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+.gp-field label b { color: var(--red); }
+.gp-input {
+  display: flex; align-items: center; gap: 10px; padding: 0 14px; height: 48px;
+  border: 1px solid var(--line); border-radius: 10px; color: var(--green-800); background: #fff;
+}
+.gp-input:focus-within { border-color: var(--green-600); box-shadow: 0 0 0 3px rgba(31, 122, 90, .15); }
+.gp-input input, .gp-input select {
+  flex: 1; min-width: 0; border: 0; outline: 0; background: transparent;
+  font: inherit; font-size: 14px; color: var(--ink);
+}
+.gp-input select:disabled { color: var(--muted); }
+.has-error .gp-input { border-color: var(--red); }
+.gp-error { display: block; margin-top: 6px; font-size: 12.5px; color: var(--red); }
+.gp-server-error { margin: 16px 0 0; padding: 10px 14px; border-radius: 10px; background: #fdecec; color: var(--red); font-size: 14px; }
+
+.gp-submit {
+  width: 100%; margin-top: 24px; height: 52px; border: 0; border-radius: 10px;
+  background: var(--green-800); color: #fff; font-size: 16px; font-weight: 600;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+}
+.gp-submit:hover:not(:disabled) { background: var(--green-900); }
+.gp-submit:disabled { opacity: .7; cursor: default; }
+
+.gp-why { padding: 22px; background: var(--green-100); border-color: var(--green-200); }
+.gp-why-head { display: flex; align-items: center; gap: 12px; }
+.gp-why-head span { width: 48px; height: 48px; border-radius: 50%; background: var(--green-800); color: #fff; display: grid; place-items: center; flex-shrink: 0; }
+.gp-why-head h3 { font-size: 20px; color: var(--green-900); }
+.gp-why p { font-size: 14px; color: var(--muted); line-height: 1.5; }
+.gp-why hr { border: 0; border-top: 1px solid var(--green-200); margin: 16px 0 12px; }
+.gp-why small { color: var(--muted); }
+.gp-example { display: flex; gap: 12px; margin-top: 10px; padding: 14px; background: #fff; border: 1px solid var(--line); border-radius: 12px; color: var(--green-800); }
+.gp-example strong { font-size: 14px; color: var(--ink); }
+.gp-example p { margin: 4px 0 0; font-size: 13px; }
+
+@media (max-width: 1100px) { .gp-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .gp-form-grid { grid-template-columns: 1fr; }
+  .gp-banner { flex-wrap: wrap; }
+  .gp-pill { margin-left: 0; }
+}

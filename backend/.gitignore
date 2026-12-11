@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+ml_artifacts/
+.pytest_cache/
+uploads/
+.env
+venv/
+.venv/
+node_modules/

@@ -1,0 +1,124 @@
+/* "Complete profile" dashboard for new school accounts */
+.school-onboarding .so-content { max-width: 1280px; }
+
+.school-onboarding .so-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 26px;
+  align-items: stretch;
+}
+
+/* ---- welcome ---- */
+.school-onboarding .so-welcome { display: flex; align-items: center; gap: 18px; }
+.school-onboarding .so-welcome-copy { flex: 1; min-width: 0; }
+.school-onboarding .so-greeting { font-size: 14px; color: #3f6f66; }
+.school-onboarding .so-welcome h2 {
+  margin: 6px 0 12px;
+  font-family: "Playfair Display", serif;
+  font-size: 34px;
+  line-height: 1.15;
+  color: #087c68;
+}
+.school-onboarding .so-welcome p { margin: 0; font-size: 13px; line-height: 1.65; color: #4d6f68; }
+.school-onboarding .so-art { position: relative; width: 190px; height: 170px; flex-shrink: 0; }
+.school-onboarding .so-bowl {
+  position: absolute; inset: 14px 20px;
+  display: grid; place-items: center;
+  font-size: 84px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #e9f7ef 0%, #d8f0e3 100%);
+}
+.school-onboarding .so-leaf { position: absolute; font-size: 30px; }
+.school-onboarding .so-leaf-a { left: 0; bottom: 6px; }
+.school-onboarding .so-leaf-b { right: 4px; bottom: 0; }
+
+/* ---- completion card ---- */
+.school-onboarding .so-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  background: #f2faf5;
+  border: 1px solid #d5eadf;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(29, 91, 74, 0.07);
+  overflow: hidden;
+}
+.school-onboarding .so-card-main { padding: 24px 24px 20px; }
+.school-onboarding .so-card-title { display: flex; gap: 12px; }
+.school-onboarding .so-card-icon {
+  width: 34px; height: 34px; flex-shrink: 0;
+  display: grid; place-items: center;
+  border-radius: 50%; background: #dff3e8; color: #087c68;
+}
+.school-onboarding .so-card-title h3 { margin: 0 0 6px; font-size: 16px; color: #087c68; }
+.school-onboarding .so-card-title p { margin: 0; font-size: 12px; line-height: 1.55; color: #5b7f78; }
+
+.school-onboarding .so-progress { margin: 22px 0 16px; }
+.school-onboarding .so-progress-label { display: flex; justify-content: space-between; font-size: 12px; color: #3f6f66; margin-bottom: 7px; }
+.school-onboarding .so-progress-track { height: 8px; border-radius: 99px; background: #dfe9e4; overflow: hidden; }
+.school-onboarding .so-progress-fill { height: 100%; border-radius: 99px; background: #087c68; transition: width .3s ease; }
+
+.school-onboarding .so-cta {
+  width: 100%; height: 46px;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  border: 0; border-radius: 8px;
+  background: #0b8a6b; color: #fff;
+  font-family: inherit; font-size: 14px; font-weight: 600;
+  cursor: pointer;
+  transition: background .2s, transform .2s, box-shadow .2s;
+}
+.school-onboarding .so-cta:hover { background: #087c68; transform: translateY(-1px); box-shadow: 0 8px 18px rgba(8, 124, 104, .22); }
+.school-onboarding .so-cta-note { display: block; margin-top: 10px; text-align: center; font-size: 11px; color: #6f8f88; }
+
+.school-onboarding .so-need { padding: 24px 22px; border-left: 1px solid #d5eadf; }
+.school-onboarding .so-need h4 { margin: 0 0 14px; font-size: 12px; color: #2f5c53; }
+.school-onboarding .so-need ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.school-onboarding .so-need li { display: flex; align-items: center; gap: 10px; font-size: 12px; color: #4d6f68; }
+.school-onboarding .so-need li span {
+  width: 24px; height: 24px; flex-shrink: 0;
+  display: grid; place-items: center;
+  border-radius: 6px; background: #e3f3ea; color: #3a9479;
+}
+
+/* ---- locked preview ---- */
+.school-onboarding .so-preview { margin-top: 34px; }
+.school-onboarding .so-preview h2 { margin: 0; font-family: "Playfair Display", serif; font-size: 24px; color: #087c68; }
+.school-onboarding .so-preview > p { margin: 4px 0 18px; font-size: 12px; color: #648d86; }
+.school-onboarding .so-preview-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+
+.school-onboarding .so-locked-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  padding: 20px 18px 16px;
+  text-align: left; font-family: inherit;
+  background: #fbfaf1;
+  border: 1px solid #e3ebe2;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.school-onboarding .so-locked-card:hover { transform: translateY(-2px); border-color: #b9dccb; box-shadow: 0 8px 22px rgba(29, 91, 74, .08); }
+.school-onboarding .so-locked-icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 50%; margin-bottom: 4px; }
+.school-onboarding .so-locked-icon.rose { background: #fde4e6; color: #e2606c; }
+.school-onboarding .so-locked-icon.green { background: #ddf1e6; color: #2a9a78; }
+.school-onboarding .so-locked-card strong { font-size: 14px; color: #47635d; }
+.school-onboarding .so-locked-text { min-height: 54px; font-size: 12px; line-height: 1.55; color: #9aaca6; }
+.school-onboarding .so-locked-footer {
+  width: 100%; margin-top: 4px;
+  display: flex; align-items: center; gap: 8px;
+  padding: 11px 12px;
+  border-radius: 9px; background: #f1f1e6;
+  font-size: 11px; color: #7c8f89;
+}
+.school-onboarding .so-locked-arrow { margin-left: auto; }
+
+@media (max-width: 1150px) {
+  .school-onboarding .so-top { grid-template-columns: 1fr; }
+  .school-onboarding .so-preview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .school-onboarding .so-card { grid-template-columns: 1fr; }
+  .school-onboarding .so-need { border-left: 0; border-top: 1px solid #d5eadf; }
+  .school-onboarding .so-art { display: none; }
+  .school-onboarding .so-welcome h2 { font-size: 27px; }
+  .school-onboarding .so-preview-grid { grid-template-columns: 1fr; }
+}
+

@@ -1,0 +1,369 @@
+.deliveries-page {
+  padding: 30px 0;
+  color: #28443c;
+}
+
+.deliveries-page .page-header {
+  margin-bottom: 18px;
+}
+
+.delivery-summary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.delivery-card {
+  padding: 15px;
+  border: 1px solid #e2ebe7;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.delivery-card span {
+  color: #89968f;
+  font-size: 10px;
+}
+
+.delivery-card strong {
+  display: block;
+  margin-top: 4px;
+  color: #31524a;
+  font-size: 22px;
+}
+
+.deliveries-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+}
+
+.deliveries-panel {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #e0eae4;
+  border-top: 4px solid #0f6b58;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgb(34 73 58 / 5%);
+}
+
+.dispatch-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.received-panel {
+  border-top-color: #1f7a4a;
+}
+
+.deliveries-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  border-bottom: 1px solid #e6eee9;
+  background: #f0f6f2;
+}
+
+.received-panel .deliveries-panel-header {
+  background: #f0f7f1;
+}
+
+.deliveries-panel-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  place-items: center;
+  border-radius: 10px;
+  background: #dce9e3;
+  color: #0f6b58;
+}
+
+.deliveries-panel-icon.received-icon {
+  background: #e6f5ea;
+  color: #1f7a4a;
+}
+
+.deliveries-panel-header h2 {
+  margin: 0;
+  color: #185b4e;
+  font-size: 15px;
+}
+
+.deliveries-panel-header p {
+  margin: 4px 0 0;
+  color: #7a8981;
+  font-size: 11px;
+}
+
+.dispatch-tabs {
+  display: flex;
+  gap: 5px;
+  padding: 10px 16px 0;
+  border-bottom: 1px solid #e6eee9;
+}
+
+.dispatch-tabs button {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 10px 8px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: #718078;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.dispatch-tabs button:hover {
+  background: #f5f9f6;
+  color: #185b4e;
+}
+
+.dispatch-tabs button.active {
+  border-bottom-color: #0f6b58;
+  background: #edf5f1;
+  color: #0f6b58;
+}
+
+.dispatch-tabs button:focus-visible,
+.dispatch-pagination button:focus-visible {
+  outline: 3px solid rgb(15 107 88 / 25%);
+  outline-offset: 2px;
+}
+
+.dispatch-panel .dispatch-tab-panel {
+  min-height: 0;
+}
+
+.dispatch-panel-list {
+  max-height: min(65vh, 680px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.dispatch-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 16px 12px;
+  border-top: 1px solid #e6eee9;
+  color: #74837b;
+  font-size: 11px;
+}
+
+.dispatch-pagination > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dispatch-pagination button {
+  padding: 6px 9px;
+  border: 1px solid #dce8e1;
+  border-radius: 7px;
+  background: #fff;
+  color: #315b49;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dispatch-pagination button:disabled {
+  color: #a7b2ac;
+  cursor: default;
+}
+
+.deliveries-panel-list {
+  padding: 4px 16px;
+}
+
+.delivery-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 4px;
+  border-bottom: 1px solid #edf2ef;
+  transition: background-color 150ms ease;
+}
+
+.delivery-row:last-child {
+  border-bottom: 0;
+}
+
+.delivery-row:hover {
+  background: #f5f9f6;
+}
+
+.delivery-row-details {
+  min-width: 0;
+}
+
+.delivery-row-details > strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #294b40;
+  font-size: 12px;
+}
+
+.delivery-row-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  color: #74837b;
+  font-size: 10px;
+}
+
+.delivery-row-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.delivery-row-meta svg {
+  flex: 0 0 auto;
+  color: #7c9b8b;
+}
+
+.delivery-row-actions {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.delivery-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 70px;
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: #f0f2f1;
+  color: #68746e;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background: #f0f2f1;
+  color: #68746e;
+}
+
+.status-dispatched,
+.status-delayed {
+  background: #fff6e5;
+  color: #a86a12;
+}
+
+.status-received {
+  background: #e6f5ea;
+  color: #1f7a4a;
+}
+
+.delivery-action-button {
+  min-height: 30px;
+  padding: 7px 12px;
+  border: 0;
+  border-radius: 7px;
+  background: #0f6b58;
+  color: #fff;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.delivery-action-button:hover {
+  background: #185b4e;
+  box-shadow: 0 3px 8px rgb(15 107 88 / 20%);
+}
+
+.delivery-action-button:disabled {
+  background: #aab8b1;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.delivery-action-button:focus-visible {
+  outline: 3px solid rgb(15 107 88 / 25%);
+  outline-offset: 2px;
+}
+
+.received-school-group {
+  margin: 12px 0;
+  padding-left: 12px;
+  border-left: 3px solid #93c9a5;
+}
+
+.received-school-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 5px 0 2px;
+  color: #315b49;
+  font-size: 11px;
+}
+
+.received-group-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #1f7a4a;
+}
+
+.received-delivery-row {
+  padding-left: 0;
+}
+
+.delivery-empty {
+  margin: 0;
+  padding: 24px 12px;
+  color: #849189;
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .deliveries-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .delivery-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .deliveries-page {
+    padding: 20px 0;
+  }
+
+  .delivery-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .delivery-row-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .dispatch-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
