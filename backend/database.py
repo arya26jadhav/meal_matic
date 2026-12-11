@@ -15,6 +15,7 @@ DATABASE_URL = os.getenv("DATABASE_URL") or (
     f"{os.getenv('DB_USER')}:{os.getenv('DB_PASSWORD')}"
     f"@{os.getenv('DB_HOST')}:{os.getenv('DB_PORT')}"
     f"/{os.getenv('DB_NAME')}"
+    + (f"?sslmode={os.getenv('DB_SSLMODE')}" if os.getenv("DB_SSLMODE") else "")
 )
 
 _engine_args = {"connect_args": {"check_same_thread": False}} if DATABASE_URL.startswith("sqlite") else {}
