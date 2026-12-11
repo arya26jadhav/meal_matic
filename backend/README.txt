@@ -14,7 +14,10 @@ Government portal backend additions
      "Invalid role. Allowed roles: SCHOOL, ORGANIZATION, SUPPLIER, GOVERNMENT"
    GOVERNMENT is already accepted there.
 
-4. Restart:  uvicorn main:app --reload --port 8001
+4. Start the backend:
+     Local development: uvicorn main:app --reload --port 8001
+     Production:         uvicorn main:app --host 0.0.0.0 --port $PORT
+   --reload is for local development only.
 
 New / changed routes
 --------------------

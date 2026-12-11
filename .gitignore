@@ -17,6 +17,8 @@ frontend/dist/
 # Databases, dumps and generated files
 *.db
 *.dump
+backend/plan.json
+archive/
 backend/uploads/
 backend/ml_artifacts/
 

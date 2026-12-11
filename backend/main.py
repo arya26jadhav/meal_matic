@@ -179,21 +179,19 @@ app = FastAPI(
 )
 
 import os
-# Always allow the local Vite dev/preview origins. Add any deployment-specific
-# origins from CORS_ORIGINS rather than letting an incomplete .env value remove
-# localhost during local development.
-_default_origins = {
-    "http://localhost:5173",
-    "http://127.0.0.1:5173",
-    "http://localhost:4173",
-    "http://127.0.0.1:4173",
-}
-_configured_origins = {
+_origins = {
     origin.strip()
     for origin in os.getenv("CORS_ORIGINS", "").split(",")
     if origin.strip()
 }
-_origins = sorted(_default_origins | _configured_origins)
+if os.getenv("APP_ENV", "production").strip().lower() == "development":
+    _origins.update({
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:4173",
+        "http://127.0.0.1:4173",
+    })
+_origins = sorted(_origins)
 
 app.add_middleware(
     CORSMiddleware,

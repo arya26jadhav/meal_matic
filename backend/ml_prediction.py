@@ -7,6 +7,7 @@ Wastage prediction API.
   POST /ml/train                                          retrain now (needs X-Admin-Key if ML_ADMIN_KEY is set)
 """
 
+import hmac
 import os
 from datetime import date as date_type
 from typing import Optional
@@ -86,7 +87,13 @@ def ml_status(db: Session = Depends(get_db)):
 @router.post("/ml/train")
 def ml_train(x_admin_key: Optional[str] = Header(None), db: Session = Depends(get_db)):
     required = os.getenv("ML_ADMIN_KEY")
-    if required and x_admin_key != required:
+    app_env = os.getenv("APP_ENV", "production").strip().lower()
+    if not required and app_env == "production":
+        raise HTTPException(status_code=503, detail="ML_ADMIN_KEY is not configured")
+    if required and (
+        x_admin_key is None
+        or not hmac.compare_digest(x_admin_key.encode("utf-8"), required.encode("utf-8"))
+    ):
         raise HTTPException(status_code=403, detail="Invalid admin key")
     att, waste = registry.train_and_store(db)
     return {"wastage_model": registry.describe(waste), "attendance_model": registry.describe(att)}

@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
+import { API_URL } from '../services/apiConfig';
 
 import {
   Leaf,
@@ -95,7 +96,7 @@ function Attendance() {
             present: r.present_count,
             classGrade: r.class_grade,
             image: r.register_photo
-              ? `${import.meta.env.VITE_API_URL || "http://localhost:8001"}/${r.register_photo.replace(/\\/g, "/")}`
+              ? `${API_URL}/${r.register_photo.replace(/\\/g, "/")}`
               : null,
             status: mapStatus(r.verification_status),
           }))
