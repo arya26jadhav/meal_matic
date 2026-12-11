@@ -19,3 +19,4 @@ google-genai>=1.0
 # --- meal optimizer (optimization/) ---
 ortools>=9.10
 reportlab>=4.0
+httpx>=0.27
